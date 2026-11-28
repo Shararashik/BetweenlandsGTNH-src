@@ -1,0 +1,16 @@
+/*
+ * WoD: compile-only dependencies, taken from the pack's mods folder (not packaged).
+ * UniMixins: Mixin annotations and the GTNH late mixin API (WoDBetweenlandsBackport LateMixinLoader, the MFQM mixin).
+ * Battlegear 2 and Waila: optional integrations of the backport (shields, moth house info); production jars, deobfuscated by RFG.
+ */
+def modsDir = file("../.minecraft/mods")
+def modJar = { String prefix -> fileTree(dir: modsDir, include: prefix + "*.jar").singleFile }
+
+dependencies {
+    // UniMixins now comes from the convention (usesMixins = true)
+    compileOnly(rfg.deobf(files(modJar("battlegear2-"))))
+    compileOnly(rfg.deobf(files(modJar("Waila-"))))
+    // MFQM: only so the mixin annotation processor finds the targets of MixinMfqmMireRing (remap = false)
+    compileOnly(files(modJar("MoreFunQuicksandMod-")))
+    compileOnly(files(modJar("angelica-")))  // only the ThreadSafeISBRH annotation
+}

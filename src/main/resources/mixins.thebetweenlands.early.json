@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8.5-GTNH",
+  "package": "thebetweenlands.mixins.early",
+  "refmap": "mixins.thebetweenlands.refmap.json",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "AccessorPotion",
+    "MixinEntityLivingBase",
+    "MixinEntityPlayer",
+    "MixinEntityTracker",
+    "MixinServerConfigurationManager"
+  ],
+  "client": [
+    "client.AccessorSoundHandler",
+    "client.MixinActiveRenderInfo",
+    "client.MixinEntity",
+    "client.MixinEntityRenderer",
+    "client.MixinGuiScreen",
+    "client.MixinMinecraft",
+    "client.MixinRenderManager"
+  ],
+  "server": []
+}

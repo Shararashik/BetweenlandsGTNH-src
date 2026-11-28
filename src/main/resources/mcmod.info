@@ -1,0 +1,21 @@
+[{
+    "modid": "thebetweenlands",
+	"name": "The Betweenlands",
+	"description": "Introducing The Betweenlands... a dark and hostile environment. This large and expansive mod adds a whole new dimension to the game.",
+	"version": "${modVersion}",
+	"mcversion": "${minecraftVersion}",
+	"authorList": [ "Angry Pixel" ],
+	"url": "http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/mods-discussion/1441135"
+},
+{
+    "modid": "wodblbackport",
+	"name": "WoD Betweenlands Backport",
+	"description": "Content of The Betweenlands 3.9.6 (1.12.2) ported on top of The Betweenlands 1.0.6-alpha for Winds of Divinity. Part of the merged Betweenlands jar.",
+	"version": "${modVersion}",
+	"mcversion": "${minecraftVersion}",
+	"authorList": [ "Winds of Divinity" ],
+	"credits": "Original content: Angry Pixel (The Betweenlands)",
+	"requiredMods": [ "thebetweenlands" ],
+	"dependencies": [ "thebetweenlands" ],
+	"useDependencyInformation": true
+}]
