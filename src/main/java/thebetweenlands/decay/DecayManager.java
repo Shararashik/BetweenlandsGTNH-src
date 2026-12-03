@@ -41,7 +41,7 @@ public class DecayManager {
 	}
 
 	public static boolean isDecayEnabled(EntityPlayer player) {
-		return player.dimension == ModInfo.DIMENSION_ID && !player.capabilities.isCreativeMode && !player.capabilities.disableDamage;
+		return player.dimension == thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID && !player.capabilities.isCreativeMode && !player.capabilities.disableDamage;
 	}
 
 	public static int getCorruptionLevel(EntityPlayer player) {

@@ -101,7 +101,7 @@ extends WorldProvider
 	@Override
 	public void registerWorldChunkManager() {
 		this.worldChunkMgr = new WorldChunkManagerBetweenlands(this.worldObj);
-		this.dimensionId = ModInfo.DIMENSION_ID;
+		this.dimensionId = thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID;
 	}
 
 	@Override

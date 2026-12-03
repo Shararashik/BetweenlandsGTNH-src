@@ -18,7 +18,7 @@ public class AmbienceSoundPlayHandler {
 	@SubscribeEvent
 	public void onPlayerCltTick(PlayerTickEvent event) {
 		if( event.phase == Phase.START && event.side == Side.CLIENT && event.player == TheBetweenlands.proxy.getClientPlayer()) {
-			if( event.player.dimension == ModInfo.DIMENSION_ID ) {
+			if( event.player.dimension == thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID ) {
 				AmbienceManager.INSTANCE.update();
 			}
 		}

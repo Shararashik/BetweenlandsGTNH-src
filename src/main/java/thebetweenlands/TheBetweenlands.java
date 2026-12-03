@@ -135,8 +135,8 @@ public class TheBetweenlands {
 
 		NetworkRegistry.INSTANCE.registerGuiHandler(instance, proxy);
 
-		DimensionManager.registerProviderType(ModInfo.DIMENSION_ID, WorldProviderBetweenlands.class, true);
-		DimensionManager.registerDimension(ModInfo.DIMENSION_ID, ModInfo.DIMENSION_ID);
+		DimensionManager.registerProviderType(thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID, WorldProviderBetweenlands.class, true);
+		DimensionManager.registerDimension(thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID, thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID);
 
 		//Message Registry
 		networkWrapper = NetworkRegistry.INSTANCE.newSimpleChannel(ModInfo.CHANNEL);

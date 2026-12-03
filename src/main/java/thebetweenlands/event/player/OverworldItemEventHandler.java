@@ -92,7 +92,7 @@ public class OverworldItemEventHandler {
 
 	private void updatePlayerInventory(EntityPlayer player) {
 		int invCount = player.inventory.getSizeInventory();
-		if(player.dimension == ModInfo.DIMENSION_ID) {
+		if(player.dimension == thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID) {
 			//Set to rotten food/tainted potion
 			for(int i = 0; i < invCount; i++) {
 				ItemStack stack = player.inventory.getStackInSlot(i);
@@ -142,7 +142,7 @@ public class OverworldItemEventHandler {
 		if(event.entityPlayer != null && !event.entityPlayer.worldObj.isRemote && !event.entityPlayer.capabilities.isCreativeMode) {
 			ItemStack stack = event.item.getEntityItem();
 			if(stack != null) {
-				if(event.entityPlayer.dimension == ModInfo.DIMENSION_ID) {
+				if(event.entityPlayer.dimension == thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID) {
 					if(this.isRotting(stack)) {
 						ItemStack rottenFoodStack = new ItemStack(BLItemRegistry.rottenFood, stack.stackSize);
 						BLItemRegistry.rottenFood.setOriginalStack(rottenFoodStack, stack);

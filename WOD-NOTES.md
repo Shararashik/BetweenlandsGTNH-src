@@ -29,7 +29,7 @@ Built jar against the released one: same 1237 classes and 1342 assets, same memb
   (`Stalker Betweenstone Height` 25, `Stalker Betweenstone Weight Factor` 1.0).
 
 ## Output
-`build.sh` also copies the jar to `build/libs/thebetweenlands-1.7-wod.jar` (author's name for the file).
+`build.sh` builds `build/libs/thebetweenlands-<version>.jar`. Since 1.23-wod versions are `<N>-wod` (author); up to 1.0.6-alpha-wod.22 they were `1.0.6-alpha-wod.<N>` and the jar was also copied as `thebetweenlands-1.7-wod.jar`.
 - Greebling Coracle much rarer (author, 2026-11-27): config weight set to 2 (was 5); its interval 2000 and "one at a time" are
   hard-coded in BLSpawns — raise the interval (e.g. 6000) and add a check radius when merging.
 
@@ -114,3 +114,4 @@ Built jar against the released one: same 1237 classes and 1342 assets, same memb
 
 - 1.0.6-alpha-wod.21: the backport config moved to `config/thebetweenlands/wodblbackport.cfg`; an old `config/wodblbackport.cfg` is moved there on start (log `[WoDBLBackport] Moved ...`).
 - 1.0.6-alpha-wod.22: `EyeHeightHook.eyeConstant` — the 1.62 eye constant in `PerspectiveFirstPerson.orient` goes through Mob Rewind's `@ModifyConstant` handler `*$mobrewind$clingingCameraEye` (camera height while clinging), which cannot reach the overwritten `orientCamera`.
+- 1.23-wod (was going to be 1.0.6-alpha-wod.23; new version naming, jar `thebetweenlands-1.23-wod.jar`): `Unload Orphan Chunks Dimensions` default is `betweenlands` instead of `20`: the word means the Betweenlands dimension with the ID from `The Betweenlands Dimension ID` (read on every check), numbers still work for other dimensions. All uses of `ModInfo.DIMENSION_ID` (a copy taken when `ModInfo` loads) now read `ConfigHandler.DIMENSION_ID`; the field is `@Deprecated`. No other hard-coded 20 in the code.

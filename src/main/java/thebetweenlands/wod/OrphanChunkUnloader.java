@@ -35,6 +35,8 @@ public final class OrphanChunkUnloader {
 	public static final OrphanChunkUnloader INSTANCE = new OrphanChunkUnloader();
 
 	private static final Set<Integer> dimensions = new HashSet<Integer>();
+	/** "betweenlands" in the list: the Betweenlands dimension, whatever ID its config gives it (read on every check). */
+	private static boolean betweenlands = false;
 	private static int interval = 600;
 	private static boolean log = true;
 
@@ -44,11 +46,17 @@ public final class OrphanChunkUnloader {
 	private OrphanChunkUnloader() {}
 
 	public static boolean init(Configuration config) {
-		String[] dims = config.getStringList("Unload Orphan Chunks Dimensions", "general", new String[] { "20" },
+		String[] dims = config.getStringList("Unload Orphan Chunks Dimensions", "general", new String[] { "betweenlands" },
 				"Dimensions where chunks loaded only by world generation (cascades) and never watched by a player are unloaded as if a player had left them. "
-						+ "Chunks in the view distance of a player and chunks kept by mods (Forge chunk tickets) are never touched. Empty = off.");
+						+ "Chunks in the view distance of a player and chunks kept by mods (Forge chunk tickets) are never touched. "
+						+ "Dimension IDs or the word betweenlands (the Betweenlands dimension, whatever ID the Betweenlands config gives it). Empty = off.");
 		dimensions.clear();
+		betweenlands = false;
 		for (String d : dims) {
+			if (d.trim().equalsIgnoreCase("betweenlands")) {
+				betweenlands = true;
+				continue;
+			}
 			try {
 				dimensions.add(Integer.parseInt(d.trim()));
 			} catch (NumberFormatException e) {
@@ -58,7 +66,7 @@ public final class OrphanChunkUnloader {
 		interval = config.getInt("Orphan Chunk Check Interval", "general", 600, 20, 72000,
 				"Ticks between two checks; a chunk must be orphaned in two checks in a row to be unloaded.");
 		log = config.getBoolean("Log Orphan Chunk Unloading", "general", true, "Write the number of unloaded orphan chunks to the log.");
-		return !dimensions.isEmpty();
+		return betweenlands || !dimensions.isEmpty();
 	}
 
 	private static int countEntities(Chunk c) {
@@ -71,7 +79,9 @@ public final class OrphanChunkUnloader {
 	public void onWorldTick(TickEvent.WorldTickEvent event) {
 		if (event.phase != TickEvent.Phase.END || event.world.isRemote || !(event.world instanceof WorldServer)) return;
 		WorldServer world = (WorldServer) event.world;
-		if (!dimensions.contains(world.provider.dimensionId) || world.getTotalWorldTime() % interval != 0) return;
+		int dim = world.provider.dimensionId;
+		if (!(dimensions.contains(dim) || betweenlands && dim == thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID)
+				|| world.getTotalWorldTime() % interval != 0) return;
 
 		ChunkProviderServer provider = world.theChunkProviderServer;
 		int keep = MinecraftServer.getServer().getConfigurationManager().getViewDistance() + 2;

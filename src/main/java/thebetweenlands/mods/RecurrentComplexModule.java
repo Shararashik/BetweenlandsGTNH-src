@@ -15,7 +15,7 @@ public class RecurrentComplexModule
     {
         if (RecurrentComplex.isLoaded())
         {
-            RecurrentComplex.registerDimensionInDictionary(ModInfo.DIMENSION_ID, Arrays.asList(REAL, NO_TOP_LIMIT, BOTTOM_LIMIT, INFINITE, PLANET_SURFACE, BETWEENLANDS, ALWAYS_NIGHT));
+            RecurrentComplex.registerDimensionInDictionary(thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID, Arrays.asList(REAL, NO_TOP_LIMIT, BOTTOM_LIMIT, INFINITE, PLANET_SURFACE, BETWEENLANDS, ALWAYS_NIGHT));
         }
     }
 

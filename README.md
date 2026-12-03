@@ -133,11 +133,11 @@ cascading world generation, modern Java and Angelica. The full list is below; ve
 ## Building
 
 ```
-sh build.sh                      # VERSION=1.0.6-alpha-wod.21 by default, JAVA_HOME defaults to C:/Program Files/Java/jdk-21
-VERSION=1.0.6-alpha-wod.22 sh build.sh
+sh build.sh                      # VERSION=1.23-wod by default, JAVA_HOME defaults to C:/Program Files/Java/jdk-21
+VERSION=1.24-wod sh build.sh
 ```
 
-Needs JDK 21. The result is `build/libs/thebetweenlands-<version>.jar`, also copied to `build/libs/thebetweenlands-1.7-wod.jar`.
+Needs JDK 21. The result is `build/libs/thebetweenlands-<version>.jar`. Versions are `<N>-wod`; `1.23-wod` follows `1.0.6-alpha-wod.22`.
 
 `dependencies.gradle` takes the optional mods (Battlegear 2, Waila, More Fun Quicksand Mod, Angelica) compile-only from
 `../.minecraft/mods`, i.e. it expects this folder to sit inside the Prism Launcher instance of the pack. To build

@@ -32,10 +32,10 @@ public class BLMusicHandler {
 		if(event.phase == Phase.START) {
 			Minecraft mc = Minecraft.getMinecraft();
 			if( mc.theWorld != null ) {
-				if( mc.theWorld.provider.dimensionId == ModInfo.DIMENSION_ID && this.prevMusicTicker == null ) {
+				if( mc.theWorld.provider.dimensionId == thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID && this.prevMusicTicker == null ) {
 					this.prevMusicTicker = getMcMusicTicker();
 					setMcMusicTicker(new BLMusicTicker(mc));
-				} else if( mc.theWorld.provider.dimensionId != ModInfo.DIMENSION_ID && this.prevMusicTicker != null ) {
+				} else if( mc.theWorld.provider.dimensionId != thebetweenlands.utils.confighandler.ConfigHandler.DIMENSION_ID && this.prevMusicTicker != null ) {
 					setMcMusicTicker(this.prevMusicTicker);
 					this.prevMusicTicker = null;
 				}
