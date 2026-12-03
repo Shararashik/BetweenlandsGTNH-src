@@ -5,6 +5,8 @@ with content of The Betweenlands 3.9.6 (1.12.2) backported and fixes for modern 
 Made for the Winds of Divinity modpack. modid `thebetweenlands`; the backported content keeps its own modid
 `wodblbackport` (same jar), so worlds made with the separate WoDBetweenlandsBackport submod keep their blocks and items.
 
+<img src="images/logo.webp" alt="Slop Port 1.7.10" width="400">
+
 **Do not install together with** the original `TheBetweenlands-1.0.6-alpha-universal.jar` or `WoDBetweenlandsBackport-*.jar`:
 this jar replaces both.
 
