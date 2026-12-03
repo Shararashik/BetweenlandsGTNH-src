@@ -145,5 +145,4 @@ elsewhere, point `modsDir` in `dependencies.gradle` to a folder with those jars.
 
 The Betweenlands is made by Angry Pixel (github.com/Angry-Pixel/The-Betweenlands); its code and assets belong to them.
 The `1.7.10` branch of their repository carries no license file, so no redistribution rights are granted by it.
-Check the terms of The Betweenlands before making this repository or its jars public.
 The build setup comes from the GTNH ExampleMod template (GTNewHorizons).
