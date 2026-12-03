@@ -10,13 +10,117 @@ this jar replaces both.
 
 ## What is different from the original 1.0.6-alpha
 
-- Backported 1.12 content: mobs, plants, trees, Raised Isles, clearings with the Spirit Tree and the Sludge Worm Dungeon,
-  shields for Battlegear 2, Draeton, simulacra, Blood Sky and Heavy Rain additions, thunderstorm, music, ambience and more.
-- The ASM coremod of the original is replaced by early mixins (UniMixins / GTNH mixin loader).
-- Fixes: chunk loading from block ticks and world generation (cascading generation), orphaned chunks in the
-  Betweenlands are unloaded, spawning area of the Betweenlands spawner, world data file name on Windows, several renderers
-  for Angelica (thread-safe plant and water rendering, shaderpack compatibility), Java 12+ reflection.
-- Version history and technical notes: `WOD-NOTES.md`.
+Short version: content of The Betweenlands 3.9.6 (1.12.2) backported, the ASM coremod replaced by mixins, fixes for
+cascading world generation, modern Java and Angelica. The full list is below; version history and technical notes are in
+`WOD-NOTES.md`. Backport settings: `config/thebetweenlands/wodblbackport.cfg`.
+
+### Mobs (from 3.9.6)
+
+- Emberling Shaman: fire jet, ember vortex, glow; drops Undying Embers (furnace fuel).
+- Wild Emberling: fire breath, swims; tamed with an Undying Ember into a pet that sits, sleeps, follows, fights and is
+  healed with octine.
+- Boulder Sprite: rolls, hides in cave walls, stalactites on its back.
+- Root Sprite: follows sporelings; drops Root Pods (grow into small giant-root clusters).
+- Bubbler Crab: melee and bubble attack; the bubble traps, lifts and pops.
+- Anadia: fish with random head, body and tail, size and colour by biome.
+- Olm: lays eggs when fed with snot. Cave Fish: schools with glowing leaders.
+- Freshwater Urchin: grows and shoots spikes.
+- Rock Snot: grabs creatures with tendrils and digests them; a placed one (from a Snot Pod) eats mobs and makes pearls.
+- Jellyfish and Cave Jellyfish: sting and shock.
+- Greebling: sits on ledges with lute or cup, plays music, vanishes when approached.
+- Greebling Coracle: boat that flees players; can be searched for loot, then sinks.
+- Shambler: tongue that catches and pulls in prey.
+- Stalker: climbs walls and ceilings, hides from view, breaks light sources, drops from the ceiling, screams for help.
+- Swarm: climbs walls, covers the player (insects on screen, damage), splits and merges.
+- Smol Sludge: hides in the ground and jumps out.
+- Chiromaw Greebling Rider: slingshot, Volarpad floater on death.
+- Chiromaw Matriarch: nests on Raised Isles, grabs and carries, barb volleys, droppings.
+- Chiromaw hatchlings: hatch from eggs on octine blocks, are fed and grow into tame chiromaws (sit on the head, double
+  jump); lightning variant.
+- Spirit Tree faces (boss): large face with spit, bite, breath, spike waves and root grabbers; small faces; tame face on a
+  small spirit tree.
+- Sludge Worm Dungeon mobs: Moving Spawner Hole, Sludge Worm, Tiny Sludge Worm and egg sacs, Wall Lamprey, Sludge Wall
+  Jet turret, Wall Living Root, Splodeshroom, Crypt Crawler (three kinds, weapons and Battlegear 2 shields), Ash Sprite,
+  Barrishee (boss), Large Sludge Worm, Sludge Menace (boss).
+- "Them": figures from a simulacrum that walk up to the player and dissolve, with a screen distortion.
+
+### World generation
+
+- Raised Isles biome with floating islands and their giant roots.
+- Swamplands Clearing and Sludge Plains Clearing sub-biomes.
+- Giant roots (Coarse Islands), Coarse Swamp Dirt patches (Swamplands).
+- Trees: Nibbletwig (Swamplands), Hearthgrove (Patchy Islands), rotten weedwood tree and dead trunk, Spirit Tree with
+  wisp circles (Swamplands Clearing).
+- Barnacles (Deep Waters), pebble piles, cave decoration (lyestone, cave moss and lichen, cave pebbles).
+- Sunken idol heads, underwater ruins, underground ruins.
+- Simulacra (deep, lake cavern, rootman).
+- Loot urns in the mud ruins of the Sludge Plains.
+- Chiromaw Matriarch nests.
+- Sludge Worm Dungeon (Sludge Plains Clearing): light tower with the beam puzzle, 7-level maze, crypt, walkways, pit
+  chambers, Decay Pit with the Sludge Menace; spike traps, rune doors, falling roofs, moving walls, crawler pits.
+- Menhirs (waystones).
+- Infested weedwood bushes.
+- Extra Wight Fortress attempts in the Marsh.
+- Blood Sky crawler pits and Heavy Rain worm pits.
+
+### Blocks and items
+
+- Wood sets (planks, stairs, slabs, fence, gate, door, trapdoor) for Nibbletwig, Hearthgrove, rotten wood and giant root;
+  treated variants (fish oil) of these and of weedwood and rubber wood.
+- Stone: stairs, slabs and walls of betweenstone, cragrock, pitstone and polished limestone; scabyst blocks, bricks,
+  carved variants, door and trapdoor; pitstone-scabyst patterns; mud brick shingles; rubber block; sulfur block; cragrock
+  brick and tile variants.
+- Mud dungeon blocks: carved and decaying mud bricks, pillars, tiles, carved rotten bark, compacted mud, collapsing blocks,
+  mirages, wall candles, candle pots, support beams, brazier, alcoves, loot pots, climbable bricks, edge plants,
+  cryptweed, string roots, pale grass, rotbulb, puffshroom.
+- Shields for Battlegear 2: weedwood, living weedwood, bone, lurker skin (raft), dentrothyst, syrmorite (charge), octine
+  (sets on fire), valonite (reflects).
+- Food: barnacle, anadia, olm eggs and olmlet, mire snail eggs, mire scramble, weeping blue petal salad, sushi, spirit
+  fruit, Pearled Pear, nibblesticks, puffshroom tendrils.
+- Materials: pebbles, octine and syrmorite nuggets, urchin spikes, snot, pearls and pearl block, chiromaw barbs,
+  sap spit, cremains, silk thread, silk grubs and cocoons, snot pods, glowing goop, anadia remains,
+  fish oil bucket, lurker skin patches, sludge worm egg sacs, captured dragonflies and chiromaws, shambler tongue,
+  dungeon herbs (ground and whole, with aspects), 16 dyes.
+- Tools and weapons: simple slingshot, Chirobarb Erupter, Predator Bow, ancient battle axe, Bone Wayfinder, rune door key.
+- Masks: spirit tree face masks (worn, hung on walls), silk mask (filters gas).
+- Ring of Mire Walking (Betweenlands ring slot).
+- Utility: moth house (silk from silk grubs), barrels, censer, offering table, wind chime, amate paper lanterns and panes,
+  silt glass lantern, lattices, item frames in 16 colours.
+- Decoration: filtered silt and filtered silt glass (plain and 16 colours, panes), reed mats, samite and canvas panels,
+  stained shingles.
+- Draeton airship with balloon, burner (sulfur fuel), leaks and patches, pullers (chiromaw, firefly, dragonfly) and
+  upgrades (anchor, furnace, crafting table, pouch).
+- Music disc Deep Water Theme.
+
+### Events and environment
+
+- Thunderstorm event during Heavy Rain, with lightning drawn to flyers and attracting simulacra.
+- Heavy Rain: 1.12 rain rendering and sounds, splashes and ripples, faster decay outside.
+- Blood Sky: 1.12 spawn entries, sporelings carrying splodeshrooms.
+- Simulacrum effects: random, imitation, weakness, resurrection, sanctuary, fertility, wisp, wisdom, blessing, "Them",
+  attraction.
+- 1.12 ambience and music tracks; boss music for Barrishee, Sludge Menace and the Spirit Tree.
+
+### Changes to original behaviour
+
+- Mob spawner of the Betweenlands covers the whole area around the player (not two strips).
+- Foreign mod spawns removed from Betweenlands biome lists.
+- Fewer swamp plants, pitcher plants and mushrooms in Swamplands.
+- Druid circles placed on a grid with a minimum distance; cragrock towers with a minimum distance.
+- All ores are opaque cubes.
+- Fireflies give less light under a shaderpack; glowing mob textures fixed for shaderpacks.
+- Food of the backport does not rot in the Betweenlands.
+
+### Technical
+
+- ASM coremod replaced by early mixins (UniMixins / GTNH mixin loader).
+- Cascading world generation reduced: decorators and ores centred (+8), orphan chunks unloaded, ore veins skip unloaded
+  chunks.
+- World data file name without a colon (saves on Windows with threaded world data saving).
+- Thread-safe plant and swamp water rendering for Angelica; shaderpack compatibility of the sky renderer and
+  post-processing.
+- Java 12+ compatible reflection (mixin accessors instead of changing `final` fields).
+- Camera and water fixes for AquaAcrobatics and WitcheryExtras.
 
 ## Requirements
 
@@ -27,8 +131,8 @@ this jar replaces both.
 ## Building
 
 ```
-sh build.sh                      # VERSION=1.0.6-alpha-wod.16 by default, JAVA_HOME defaults to C:/Program Files/Java/jdk-21
-VERSION=1.0.6-alpha-wod.17 sh build.sh
+sh build.sh                      # VERSION=1.0.6-alpha-wod.21 by default, JAVA_HOME defaults to C:/Program Files/Java/jdk-21
+VERSION=1.0.6-alpha-wod.22 sh build.sh
 ```
 
 Needs JDK 21. The result is `build/libs/thebetweenlands-<version>.jar`, also copied to `build/libs/thebetweenlands-1.7-wod.jar`.

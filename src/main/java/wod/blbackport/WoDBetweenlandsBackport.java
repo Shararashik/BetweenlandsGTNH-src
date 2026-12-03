@@ -28,7 +28,7 @@ import wod.blbackport.world.BLSpawns;
 
 /**
  * Backport of content from The Betweenlands 3.9.6 (1.12.2) on top of The Betweenlands 1.0.6-alpha (1.7.10), plus the
- * Betweenlands shader compatibility (moved from WoDCompat 1.55). Config: config/wodblbackport.cfg.
+ * Betweenlands shader compatibility (moved from WoDCompat 1.55). Config: config/thebetweenlands/wodblbackport.cfg.
  */
 @Mod(modid = WoDBetweenlandsBackport.MODID, name = "WoD Betweenlands Backport", version = "0.150",
         dependencies = "required-after:thebetweenlands;after:battlegear2")
@@ -73,7 +73,15 @@ public class WoDBetweenlandsBackport {
 
     @Mod.EventHandler
     public void preInit(FMLPreInitializationEvent event) {
-        config = new Configuration(event.getSuggestedConfigurationFile());
+        // WoD: config/thebetweenlands/wodblbackport.cfg, next to the Betweenlands config; an old config/wodblbackport.cfg is moved there
+        java.io.File cfgFile = new java.io.File(event.getModConfigurationDirectory(), "thebetweenlands/wodblbackport.cfg");
+        java.io.File oldCfg = event.getSuggestedConfigurationFile();
+        if (!cfgFile.exists() && oldCfg.exists()) {
+            cfgFile.getParentFile().mkdirs();
+            if (oldCfg.renameTo(cfgFile)) cpw.mods.fml.common.FMLLog.info("[WoDBLBackport] Moved %s to %s", oldCfg, cfgFile);
+            else cpw.mods.fml.common.FMLLog.warning("[WoDBLBackport] Could not move %s to %s", oldCfg, cfgFile);
+        }
+        config = new Configuration(cfgFile);
         BLSpawns.loadConfig(config);
         wod.blbackport.compat.BLTweaks.init(config);
         PebbleGenerator.loadConfig(config);

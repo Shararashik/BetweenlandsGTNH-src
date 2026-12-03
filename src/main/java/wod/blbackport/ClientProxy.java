@@ -21,6 +21,7 @@ public class ClientProxy extends CommonProxy {
     @Override
     public void preInit(Configuration config) {
         MinecraftForge.EVENT_BUS.register(new ParticleSprites());
+        MinecraftForge.EVENT_BUS.register(new wod.blbackport.client.SoundNameFix()); // wod.20
         int renderId = RenderingRegistry.getNextAvailableRenderId();
         wod.blbackport.block.BlockPebblePile.renderId = renderId;
         wod.blbackport.block.BlockLootUrn.renderId = renderId;

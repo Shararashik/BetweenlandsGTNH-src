@@ -24,6 +24,15 @@ public class RenderWight extends RenderLiving {
 	public RenderWight() {
 		super(model, 0.5F);
 		this.renderPassModel = model;
+		// WoD (wod.20): out of Angelica's entity batching (it collects model parts and draws them later, losing the
+		// colour, alpha test, colour mask and matrix changes this renderer makes between its passes; the wight head
+		// was dark, see-through and misplaced). State 2 = DENIED of Angelica's IBatchEligibility, set on this
+		// renderer only; batching stays on for everything else. Reflection: Angelica is optional.
+		try {
+			this.getClass().getMethod("angelica$setBatchState", byte.class).invoke(this, (byte) 2);
+		} catch (Throwable t) {
+			// no Angelica entity batching
+		}
 	}
 
 	@Override
@@ -37,15 +46,13 @@ public class RenderWight extends RenderLiving {
 		}
 
 		GL11.glColor4f(0, 0, 0, 0);
-		if (wod.blbackport.compat.BetweenlandsShaderTweaks.shaderPackInUse()) GL11.glDepthMask(false); // WoD: fog of the pack behind the wight
 	}
 
 	@Override
 	protected int shouldRenderPass(EntityLivingBase entityliving, int pass, float partialTickTime) {
-		int result = this.shouldRenderPassBL(entityliving, pass, partialTickTime);
-		// WoD: the method starts with glDepthMask(true); under a shaderpack keep depth writes off while passes follow
-		if (result >= 0 && wod.blbackport.compat.BetweenlandsShaderTweaks.shaderPackInUse()) GL11.glDepthMask(false);
-		return result;
+		// WoD: as in the original Betweenlands (wod.17 reverted the depth change of 0.109, wod.19 the head tweaks of
+		// wod.18; the broken head came from Angelica's entity batching, off in angelica-modules.cfg).
+		return this.shouldRenderPassBL(entityliving, pass, partialTickTime);
 	}
 
 	private int shouldRenderPassBL(EntityLivingBase entityliving, int pass, float partialTickTime) {

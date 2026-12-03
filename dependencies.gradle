@@ -12,5 +12,7 @@ dependencies {
     compileOnly(rfg.deobf(files(modJar("Waila-"))))
     // MFQM: only so the mixin annotation processor finds the targets of MixinMfqmMireRing (remap = false)
     compileOnly(files(modJar("MoreFunQuicksandMod-")))
+    // RiftFlux: only so the mixin annotation processor finds the target of MixinRFTitanBandWight (remap = false)
+    compileOnly(files(modJar("RiftFlux-")))
     compileOnly(files(modJar("angelica-")))  // only the ThreadSafeISBRH annotation
 }

@@ -95,6 +95,21 @@ Built jar against the released one: same 1237 classes and 1342 assets, same memb
 - Shaderpack: treating `fogMode` 0 as "no fog" in `GetModDimFog` removed all Betweenlands fog (Angelica reports 0 for the BL fog too); reverted, only the translucent entity alpha change stays. WoDCompat 1.71 removes Angelica's "no DH support" chat lines outside the overworld.
 - Profiles 2026-11-28 n5BTtqEaSh (server, wod.15) / fZUrWlZ1KX (client): server TPS 15.7, median tick 26.5 ms (was 43-62), chunk loading 9% of the thread (was 36%), swamp water block ticks 0.4% (3.9%), entity ticks 35% (EntityMob subclasses 19.8%), 1616 entities, 524 Swamp Hags. Client: Angelica deferred block meshing 0.4% (was 14%), entity rendering 17.6%, shadow pass 14.3%, AnExtraTouch wakes 6.1%.
 
+### 1.0.6-alpha-wod.20
+- The two wight fixes moved here from WoDCompat 1.72: `wod.blbackport.mixins.MixinRFTitanBandWight` (late, with RiftFlux; RiftFlux is compile-only in `dependencies.gradle` for the annotation processor) and the Angelica batching exclusion, now in the `RenderWight` constructor (`angelica$setBatchState(2)` by reflection).
+- `wod.blbackport.client.SoundNameFix`: some BL and backport sounds arrived as `minecraft:thebetweenlands:snailLiving` (another mod puts the vanilla domain in front of the full name; not found in the mods' mixins); `PlaySoundEvent17` (LOWEST) turns them back into `thebetweenlands:snailLiving`, the first one logs its call stack (`[WoDBLBackport] Sound ... played as ...`).
+
+### 1.0.6-alpha-wod.19
+- `RenderWight` exactly as in the original Betweenlands again (the two wod.18 tweaks removed). The broken wight head (a dark full-size head above the player, the possession head see-through and misplaced) came from two other mods, fixed in WoDCompat 1.72: RiftFlux's Titan Band (`ItemTitanBand.isTitanBandPassenger` is true on the client for any living rider of a player, so the wight was placed above the player's head; `MixinRFTitanBandWight`) and Angelica 2.2.14 entity batching, which loses the colour, alpha test, colour mask and matrix changes RenderWight makes between its passes (`AngelicaBatchExclusions` marks the wight renderer DENIED; batching stays on). Not a result of the ASM -> mixin port (compared: the camera mixins match the old transformer).
+
+### 1.0.6-alpha-wod.18
+- Wight flying as a head (volatile, its possession attack): the main render pass draws the whole model with colour 0 / alpha 0, meant to be invisible; under a shaderpack it showed as a dark wight head about 1.5 blocks above the player. `RenderWight.renderModel` is skipped while volatile (the head has its own depth pass). While riding the local player the head is drawn at the player's feet + 1.37 (what BL's `getYOffset` -1.6 gives), whatever other mods do to the rider position.
+
+### 1.0.6-alpha-wod.17
+- Wight: the depth-mask change of backport 0.109 (the wight did not write depth under a shaderpack, so the pack fog behind it showed through) is reverted; `RenderWight` draws as in the original Betweenlands again (the author found the wight see-through and its head invisible).
+
 ### 1.0.6-alpha-wod.16
 - Cragrock towers: minimum distance `Cragrock Tower Min Distance` (`worldgen`, 96 blocks, 0 = no limit). The mod tries 5 places in one of five Coarse Islands chunks and checks only that the place is free, so towers could stand side by side. Built towers are stored in `data/thebetweenlands_wod_cragrock_towers.dat` and logged (`[Betweenlands] Cragrock tower at x z`); an attempt closer than the distance to a stored tower is skipped, other attempts unchanged. Towers built before wod.16 are not stored.
 - Swamp Hags left as they are (author). Dense fog on join (2026-11-28 02:44) was a real event on the server, `Fix Dense Fog On Join` works.
+
+- 1.0.6-alpha-wod.21: the backport config moved to `config/thebetweenlands/wodblbackport.cfg`; an old `config/wodblbackport.cfg` is moved there on start (log `[WoDBLBackport] Moved ...`).
