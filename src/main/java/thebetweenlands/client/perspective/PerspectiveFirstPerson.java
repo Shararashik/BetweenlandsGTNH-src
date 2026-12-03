@@ -12,7 +12,7 @@ import org.lwjgl.opengl.GL11;
 public class PerspectiveFirstPerson extends Perspective {
 	@Override
 	protected final void orient(Minecraft mc, World world, EntityRenderer entityRenderer, EntityLivingBase viewer, double x, double y, double z, float yaw, float pitch, float delta) {
-		float eye = thebetweenlands.wod.EyeHeightHook.adjust(viewer.yOffset - 1.62F); // WoD: eye offset of WitcheryExtras and AquaAcrobatics (was WoDCompat)
+		float eye = thebetweenlands.wod.EyeHeightHook.adjust(viewer.yOffset - thebetweenlands.wod.EyeHeightHook.eyeConstant(1.62F)); // WoD: eye offset of WitcheryExtras and AquaAcrobatics (was WoDCompat)
 		y -= eye;
 		if (viewer.isPlayerSleeping()) {
 			eye++;

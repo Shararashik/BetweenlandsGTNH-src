@@ -113,3 +113,4 @@ Built jar against the released one: same 1237 classes and 1342 assets, same memb
 - Swamp Hags left as they are (author). Dense fog on join (2026-11-28 02:44) was a real event on the server, `Fix Dense Fog On Join` works.
 
 - 1.0.6-alpha-wod.21: the backport config moved to `config/thebetweenlands/wodblbackport.cfg`; an old `config/wodblbackport.cfg` is moved there on start (log `[WoDBLBackport] Moved ...`).
+- 1.0.6-alpha-wod.22: `EyeHeightHook.eyeConstant` — the 1.62 eye constant in `PerspectiveFirstPerson.orient` goes through Mob Rewind's `@ModifyConstant` handler `*$mobrewind$clingingCameraEye` (camera height while clinging), which cannot reach the overwritten `orientCamera`.
