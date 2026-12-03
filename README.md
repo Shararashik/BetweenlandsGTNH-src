@@ -5,7 +5,7 @@ with content of The Betweenlands 3.9.6 (1.12.2) backported and fixes for modern 
 Made for the Winds of Divinity modpack. modid `thebetweenlands`; the backported content keeps its own modid
 `wodblbackport` (same jar), so worlds made with the separate WoDBetweenlandsBackport submod keep their blocks and items.
 
-<img src="images/logo.webp" alt="Slop Port 1.7.10" width="400">
+<img src="images/logo.png" alt="Slop Port 1.7.10" width="400">
 
 **Do not install together with** the original `TheBetweenlands-1.0.6-alpha-universal.jar` or `WoDBetweenlandsBackport-*.jar`:
 this jar replaces both.
@@ -147,4 +147,5 @@ elsewhere, point `modsDir` in `dependencies.gradle` to a folder with those jars.
 
 The Betweenlands is made by Angry Pixel (github.com/Angry-Pixel/The-Betweenlands); its code and assets belong to them.
 The `1.7.10` branch of their repository carries no license file, so no redistribution rights are granted by it.
+Check the terms of The Betweenlands before making this repository or its jars public.
 The build setup comes from the GTNH ExampleMod template (GTNewHorizons).

@@ -18,6 +18,8 @@
 *.[eE][pP][sS]          binary
 *.[xX][cC][fF]          binary
 *.[pP][sS][dD]          binary
+*.[wW][eE][bB][pP]       binary
+*.[bB][mM][pP]          binary
 
 # Audio files are binary
 *.[kK][aA][rR]          binary
