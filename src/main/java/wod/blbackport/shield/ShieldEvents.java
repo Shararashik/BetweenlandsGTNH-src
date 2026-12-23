@@ -10,7 +10,6 @@ import java.util.List;
 import java.util.Map;
 import mods.battlegear2.api.PlayerEventChild;
 import mods.battlegear2.api.core.IBattlePlayer;
-import mods.battlegear2.api.core.IInventoryPlayerBattle;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.player.EntityPlayer;
@@ -94,8 +93,7 @@ public final class ShieldEvents {
     /** The shield the player is blocking with (BG2 battle mode, offhand), or null. */
     public static ItemStack blockingShield(EntityPlayer player) {
         if (!(player instanceof IBattlePlayer) || !((IBattlePlayer) player).battlegear2$isBlockingWithShield()) return null;
-        if (!(player.inventory instanceof IInventoryPlayerBattle)) return null;
-        ItemStack s = ((IInventoryPlayerBattle) player.inventory).battlegear2$getCurrentOffhandWeapon();
+        ItemStack s = Offhand.get(player);
         return s != null && s.getItem() instanceof ItemBLShield ? s : null;
     }
 

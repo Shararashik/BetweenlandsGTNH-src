@@ -65,10 +65,8 @@ public class EntityLurkerSkinRaft extends EntityBoat {
         net.minecraft.entity.player.InventoryPlayer inv = player.inventory;
         if (inv.getCurrentItem() == stack) { // getCurrentItem
             inv.setInventorySlotContents(inv.currentItem, null); // setInventorySlotContents(currentItem)
-        } else if (inv instanceof mods.battlegear2.api.core.IInventoryPlayerBattle
-                && ((mods.battlegear2.api.core.IInventoryPlayerBattle) inv).battlegear2$getCurrentOffhandWeapon() == stack) {
-            ((mods.battlegear2.api.core.IInventoryPlayerBattle) inv).battlegear2$setInventorySlotContents(
-                    inv.currentItem + mods.battlegear2.api.core.IInventoryPlayerBattle.WEAPON_SETS, null, true);
+        } else if (Offhand.get(player) == stack) {
+            Offhand.clear(player);
         }
     }
 
