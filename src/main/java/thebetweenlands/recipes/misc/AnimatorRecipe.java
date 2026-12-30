@@ -58,6 +58,11 @@ public class AnimatorRecipe {
 		return this.result;
 	}
 
+	/** All results with their weights if {@link #onAnimated} picks one at random, else null. */
+	public thebetweenlands.utils.WeightedRandomItem[] getRandomResults() {
+		return null;
+	}
+
 	public Class<? extends Entity> getSpawnEntityClass() {
 		return this.spawnEntity;
 	}

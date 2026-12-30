@@ -76,7 +76,7 @@ cascading world generation, modern Java and Angelica. The full list is below; ve
   chambers, Decay Pit with the Sludge Menace; spike traps, rune doors, falling roofs, moving walls, crawler pits.
 - Menhirs (waystones).
 - Infested weedwood bushes.
-- Extra Wight Fortress attempts in the Marsh.
+- Extra Wight Fortress attempts in the Marsh, and a minimum distance between fortresses (`Wight Fortress Min Distance`, 384 blocks, 0 = none).
 - Blood Sky crawler pits and Heavy Rain worm pits.
 
 ### Blocks and items
@@ -144,7 +144,7 @@ cascading world generation, modern Java and Angelica. The full list is below; ve
 
 - Minecraft 1.7.10, Forge 10.13.4.1614, UniMixins (or another GTNH mixin loader).
 - Dep Ensurer 0.0.1 or newer and, on the client, the two original Betweenlands jars (see Installing).
-- Optional: Battlegear 2 or Backhand (shields; with Backhand they are raised with the use key, in either hand), Waila (moth house info), Thaumcraft (warp from "Them"), More Fun Quicksand Mod
+- Optional: NotEnoughItems (recipe pages for the mortar, purifier, animator, dark druid altar, compost bin and the special crafting recipes), Battlegear 2 (or its fork for Backhand) or Backhand (shields; with Backhand they are raised with the use key, in either hand), Waila (moth house info), Thaumcraft (warp from "Them"), More Fun Quicksand Mod
   (Mire Walking Ring on its blocks), Angelica (background block rendering), AquaAcrobatics / WitcheryExtras (camera fixes).
 
 ## Building
@@ -157,7 +157,7 @@ VERSION=1.26-wod sh build.sh
 Needs JDK 21. The result is `build/libs/thebetweenlands-<version>.jar`. Versions are `<N>-wod`; `1.23-wod` follows `1.0.6-alpha-wod.22`.
 
 `dependencies.gradle` takes the optional mods (Battlegear 2, Waila, More Fun Quicksand Mod, Angelica) compile-only from
-`../../.minecraft/mods`, i.e. it expects this folder to sit two levels inside the Prism Launcher instance of the pack. Backhand comes from the GTNH maven. To build
+`../../.minecraft/mods`, i.e. it expects this folder to sit two levels inside the Prism Launcher instance of the pack. Backhand and NotEnoughItems come from the GTNH maven. To build
 elsewhere, point `modsDir` in `dependencies.gradle` to a folder with those jars.
 
 ## Credits and license

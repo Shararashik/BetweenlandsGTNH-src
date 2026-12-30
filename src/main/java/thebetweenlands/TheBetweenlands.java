@@ -236,6 +236,7 @@ public class TheBetweenlands {
 		CraftingManager.getInstance().getRecipeList().addAll(doorRecipes);
 
 		RecurrentComplexModule.init();
+		if (event.getSide().isClient()) thebetweenlands.compat.nei.NEIMessages.send();
 	}
 
 	@EventHandler

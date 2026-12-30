@@ -17,6 +17,7 @@ import net.minecraft.util.MovingObjectPosition;
 import net.minecraft.util.MovingObjectPosition.MovingObjectType;
 import net.minecraft.util.StatCollector;
 import net.minecraft.world.World;
+import thebetweenlands.items.BLItemRegistry;
 import thebetweenlands.lib.ModInfo;
 
 import java.util.LinkedHashMap;
@@ -101,6 +102,13 @@ public class ItemSpawnEggs
         return is;
     }
     
+    /** The spawn egg of a mob, or null. */
+    public static ItemStack getEgg(Class<?> entity) {
+        for (EggData egg : eggTypes.values())
+            if (egg.entityClass == entity) return new ItemStack(BLItemRegistry.spawnEggs, 1, egg.id);
+        return null;
+    }
+
     public static EntityLiving getEntity(World world, double x, double y, double z, ItemStack is)
     {
         EggData egg = getEggData(is);

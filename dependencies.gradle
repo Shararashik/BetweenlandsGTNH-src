@@ -12,6 +12,8 @@ dependencies {
     compileOnly(rfg.deobf(files(modJar("Waila-"))))
     // Backhand: the other optional offhand mod for the shields, from the GTNH maven
     compileOnly("com.github.GTNewHorizons:Backhand:1.9.3:dev") { transitive = false }
+    // NEI: the recipe pages (thebetweenlands.compat.nei)
+    compileOnly("com.github.GTNewHorizons:NotEnoughItems:2.8.162-GTNH:dev") { transitive = false }
     // MFQM: only so the mixin annotation processor finds the targets of MixinMfqmMireRing (remap = false)
     compileOnly(files(modJar("MoreFunQuicksandMod-")))
     // RiftFlux: only so the mixin annotation processor finds the target of MixinRFTitanBandWight (remap = false)

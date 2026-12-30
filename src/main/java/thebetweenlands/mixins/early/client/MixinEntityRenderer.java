@@ -13,6 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import thebetweenlands.client.perspective.Perspective;
 import thebetweenlands.forgeevent.BLForgeHooksClient;
+import thebetweenlands.wod.EyeHeightHook;
 
 /**
  * WoD: was transformEntityRenderer. The coremod also kept the culling frustum of renderWorld in a new field
@@ -29,9 +30,13 @@ public abstract class MixinEntityRenderer {
 	/**
 	 * @author The Betweenlands
 	 * @reason the camera is placed by the BL perspective
+	 *
+	 * The 1.62F of the vanilla body must stay a literal in this method: Mob Rewind has a required
+	 * {@code @ModifyConstant} on it (eye height while clinging) and the game does not start when it is missing.
 	 */
 	@Overwrite
 	public void orientCamera(float partialTicks) { // public: an access transformer of another mod makes the target public, an overwrite may not reduce it
+		EyeHeightHook.setEyeConstant(1.62F);
 		this.cloudFog = Perspective.orient(partialTicks);
 	}
 

@@ -60,6 +60,12 @@ public class WeightedRandomItem extends WeightedRandom.Item
         return this;        
     }
 
+    /** The stack as it was given, for recipe pages. */
+    public ItemStack getStack()
+    {
+        return this.item.copy();
+    }
+
     public ItemStack getItem(Random random)
     {
         ItemStack itemstack = this.item.copy();

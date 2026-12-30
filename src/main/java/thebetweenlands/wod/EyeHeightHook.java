@@ -15,30 +15,21 @@ public final class EyeHeightHook {
 
     private static Method witcheryExtras;
     private static Method aquaAcrobatics;
-    private static Method mobRewindEye;
+    private static float eyeConstant = 1.62F;
     private static boolean searched;
 
     private EyeHeightHook() {}
 
     /**
-     * The 1.62 in "viewer.yOffset - 1.62F": Mob Rewind replaces it with its own eye height while the player clings
-     * to a mob (@ModifyConstant on orientCamera, handler "constant$...$mobrewind$clingingCameraEye").
+     * The 1.62 in "viewer.yOffset - 1.62F". The overwritten orientCamera passes it in before the perspective runs, so a
+     * &#64;ModifyConstant on orientCamera (Mob Rewind: eye height while the player clings to a ceiling) still applies.
      */
-    public static float eyeConstant(float normal) {
-        Object renderer = Minecraft.getMinecraft().entityRenderer;
-        if (renderer == null) {
-            return normal;
-        }
-        search(renderer);
-        if (mobRewindEye != null) {
-            try {
-                return (Float) mobRewindEye.invoke(renderer, normal);
-            } catch (Exception e) {
-                FMLLog.warning("[Betweenlands] Mob Rewind eye handler failed: %s", e);
-                mobRewindEye = null;
-            }
-        }
-        return normal;
+    public static void setEyeConstant(float value) {
+        eyeConstant = value;
+    }
+
+    public static float eyeConstant() {
+        return eyeConstant;
     }
 
     private static void search(Object renderer) {
@@ -46,7 +37,6 @@ public final class EyeHeightHook {
             searched = true;
             witcheryExtras = find(renderer, "$WitcheryExtras$applyOffset");
             aquaAcrobatics = find(renderer, "$aquaacrobatics$getEyeHeight");
-            mobRewindEye = find(renderer, "$mobrewind$clingingCameraEye");
         }
     }
 

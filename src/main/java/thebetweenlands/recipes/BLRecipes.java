@@ -509,6 +509,11 @@ public class BLRecipes {
 			};
 
 			@Override
+			public WeightedRandomItem[] getRandomResults() {
+				return this.items;
+			}
+
+			@Override
 			public ItemStack onAnimated(World world, int x, int y, int z) {
 				WeightedRandomItem randItem = (WeightedRandomItem) WeightedRandom.getRandomItem(world.rand, this.items);
 				ItemStack result = randItem.getItem(world.rand);

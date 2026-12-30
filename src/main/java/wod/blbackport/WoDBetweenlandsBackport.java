@@ -120,6 +120,7 @@ public class WoDBetweenlandsBackport {
         // WoD (merge step 3): cascades and chunks they leave loaded
         thebetweenlands.wod.PendingRuins.init(config);
         thebetweenlands.wod.CragrockTowers.init(config);
+        thebetweenlands.wod.WightFortresses.init(config);
         thebetweenlands.wod.DeferredFeatures.init(config);
         if (thebetweenlands.wod.DeferredFeatures.enabled) cpw.mods.fml.common.FMLCommonHandler.instance().bus().register(new thebetweenlands.wod.DeferredFeatures.Ticker());
         if (thebetweenlands.wod.PendingRuins.enabled) cpw.mods.fml.common.FMLCommonHandler.instance().bus().register(new thebetweenlands.wod.PendingRuins.Ticker());

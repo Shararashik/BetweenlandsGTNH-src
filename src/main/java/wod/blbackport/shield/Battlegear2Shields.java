@@ -3,13 +3,11 @@ package wod.blbackport.shield;
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
 import mods.battlegear2.api.PlayerEventChild;
 import mods.battlegear2.api.core.IBattlePlayer;
-import mods.battlegear2.api.core.IInventoryPlayerBattle;
 import net.minecraft.entity.player.EntityPlayer;
-import net.minecraft.entity.player.InventoryPlayer;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.common.MinecraftForge;
 
-/** Battlegear 2: it handles stamina, angle and durability itself and posts ShieldBlockEvent. Only loaded with BG2. */
+/** Battlegear 2 or its fork for Backhand: it handles stamina, angle and durability itself and posts ShieldBlockEvent. Only loaded with BG2. */
 public final class Battlegear2Shields implements OffhandShields {
 
     @Override
@@ -25,17 +23,13 @@ public final class Battlegear2Shields implements OffhandShields {
     @Override
     public ItemStack blockingShield(EntityPlayer player) {
         if (!(player instanceof IBattlePlayer) || !((IBattlePlayer) player).battlegear2$isBlockingWithShield()) return null;
-        if (!(player.inventory instanceof IInventoryPlayerBattle)) return null;
-        ItemStack s = ((IInventoryPlayerBattle) player.inventory).battlegear2$getCurrentOffhandWeapon();
+        ItemStack s = Offhand.get(player);
         return s != null && s.getItem() instanceof ItemBLShield ? s : null;
     }
 
     @Override
     public void clearOffhand(EntityPlayer player, ItemStack stack) {
-        InventoryPlayer inv = player.inventory;
-        if (inv instanceof IInventoryPlayerBattle && ((IInventoryPlayerBattle) inv).battlegear2$getCurrentOffhandWeapon() == stack) {
-            ((IInventoryPlayerBattle) inv).battlegear2$setInventorySlotContents(inv.currentItem + IInventoryPlayerBattle.WEAPON_SETS, null, true);
-        }
+        if (stack != null && Offhand.get(player) == stack) Offhand.clear(player);
     }
 
     @Override
