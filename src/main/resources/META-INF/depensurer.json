@@ -1,0 +1,2346 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "modId": "thebetweenlands",
+      "class": "",
+      "deps": [
+        {
+          "id": "betweenlands1710",
+          "name": "The Betweenlands 1.0.6-alpha (1.7.10)",
+          "file": "TheBetweenlands-1.0.6-alpha-universal.jar",
+          "sha1": [
+            "7c3545241a71642bf692030ff2266da575c2afcc"
+          ],
+          "modId": "",
+          "versions": "",
+          "alternativeOf": "",
+          "curseforge": {
+            "project": 243363,
+            "slug": "angry-pixel-the-betweenlands-mod",
+            "file": 2317389
+          },
+          "urls": [],
+          "include": [
+            "assets/thebetweenlands/sounds/*",
+            "assets/thebetweenlands/sounds/ambience/*",
+            "assets/thebetweenlands/sounds/boss/**",
+            "assets/thebetweenlands/sounds/menu/**",
+            "assets/thebetweenlands/sounds/music/**",
+            "assets/thebetweenlands/sounds/records/**",
+            "assets/thebetweenlands/textures/armour/**",
+            "assets/thebetweenlands/textures/blocks/*",
+            "assets/thebetweenlands/textures/blocks/crops/**",
+            "assets/thebetweenlands/textures/blocks/dugDirt/**",
+            "assets/thebetweenlands/textures/entity/*",
+            "assets/thebetweenlands/textures/gui/**",
+            "assets/thebetweenlands/textures/items/**",
+            "assets/thebetweenlands/textures/particle/**",
+            "assets/thebetweenlands/textures/player/**",
+            "assets/thebetweenlands/textures/sky/**",
+            "assets/thebetweenlands/textures/tiles/**",
+            "assets/thebetweenlands/textures/unused/**"
+          ],
+          "exclude": [
+            "assets/thebetweenlands/sounds/ambience/CaveAmbience.ogg",
+            "assets/thebetweenlands/sounds/ambience/SwampAmbience.ogg",
+            "assets/thebetweenlands/textures/blocks/deadGrassSide.png",
+            "assets/thebetweenlands/textures/blocks/deadGrassTop.png",
+            "assets/thebetweenlands/textures/blocks/portal.png",
+            "assets/thebetweenlands/textures/blocks/portal.png.mcmeta",
+            "assets/thebetweenlands/textures/blocks/Portal.txt",
+            "assets/thebetweenlands/textures/blocks/tar.png",
+            "assets/thebetweenlands/textures/blocks/tar.png.mcmeta",
+            "assets/thebetweenlands/textures/blocks/tarFlowing.png",
+            "assets/thebetweenlands/textures/blocks/tarFlowing.png.mcmeta",
+            "assets/thebetweenlands/textures/blocks/water.txt",
+            "assets/thebetweenlands/textures/blocks/water_flow.txt",
+            "assets/thebetweenlands/textures/entity/darkDruidGlow.png",
+            "assets/thebetweenlands/textures/entity/fairy_lights.png",
+            "assets/thebetweenlands/textures/entity/fairy_lights.png.mcmeta",
+            "assets/thebetweenlands/textures/entity/sporelingGlow.png",
+            "assets/thebetweenlands/textures/entity/swampHagEyes.png",
+            "assets/thebetweenlands/textures/entity/tarBeastOverlay.png",
+            "assets/thebetweenlands/textures/entity/tarminionOverlay.png"
+          ],
+          "remap": [],
+          "neutralize": true,
+          "side": "CLIENT",
+          "optional": false
+        },
+        {
+          "id": "betweenlands396",
+          "name": "The Betweenlands 3.9.6 (1.12.2)",
+          "file": "TheBetweenlands-3.9.6-universal.jar",
+          "sha1": [
+            "5ebc8805b1152fdb1220f4fe8b38741d4723cfba"
+          ],
+          "modId": "",
+          "versions": "",
+          "alternativeOf": "",
+          "curseforge": {
+            "project": 243363,
+            "slug": "angry-pixel-the-betweenlands-mod",
+            "file": 4479688
+          },
+          "urls": [],
+          "include": [
+            "assets/thebetweenlands/sounds/*",
+            "assets/thebetweenlands/sounds/ambience/*",
+            "assets/thebetweenlands/sounds/boss/barrishee_theme.ogg",
+            "assets/thebetweenlands/sounds/boss/pit_of_decay_loop.ogg",
+            "assets/thebetweenlands/sounds/music/enter_the_mire.ogg",
+            "assets/thebetweenlands/sounds/music/ghostfaces.ogg",
+            "assets/thebetweenlands/sounds/music/greebling_music_1.ogg",
+            "assets/thebetweenlands/sounds/music/greebling_music_2.ogg",
+            "assets/thebetweenlands/sounds/music/numbskull.ogg",
+            "assets/thebetweenlands/sounds/music/the_quietus.ogg",
+            "assets/thebetweenlands/sounds/records/deep_water_theme.ogg",
+            "assets/thebetweenlands/textures/armor/silk_mask.png",
+            "assets/thebetweenlands/textures/blocks/amate_paper_pane_1_ct_0.png",
+            "assets/thebetweenlands/textures/blocks/amate_paper_pane_2.png",
+            "assets/thebetweenlands/textures/blocks/amate_paper_pane_3.png",
+            "assets/thebetweenlands/textures/blocks/barnacle_1.png",
+            "assets/thebetweenlands/textures/blocks/barnacle_2.png",
+            "assets/thebetweenlands/textures/blocks/barnacle_3.png",
+            "assets/thebetweenlands/textures/blocks/barnacle_4.png",
+            "assets/thebetweenlands/textures/blocks/betweenstone_pebble_pile.png",
+            "assets/thebetweenlands/textures/blocks/betweenstone_pebble_pile_water.png",
+            "assets/thebetweenlands/textures/blocks/chain_particles.png",
+            "assets/thebetweenlands/textures/blocks/coarse_swamp_dirt.png",
+            "assets/thebetweenlands/textures/blocks/compacted_mud.png",
+            "assets/thebetweenlands/textures/blocks/cragrock_bricks_cracked.png",
+            "assets/thebetweenlands/textures/blocks/cragrock_bricks_mossy.png",
+            "assets/thebetweenlands/textures/blocks/cragrock_tiles_cracked.png",
+            "assets/thebetweenlands/textures/blocks/cragrock_tiles_mossy.png",
+            "assets/thebetweenlands/textures/blocks/cryptweed.png",
+            "assets/thebetweenlands/textures/blocks/cryptweed_bottom.png",
+            "assets/thebetweenlands/textures/blocks/dead_grass_side.png",
+            "assets/thebetweenlands/textures/blocks/dead_grass_top.png",
+            "assets/thebetweenlands/textures/blocks/diagonal_energy_barrier_ct_0.png.mcmeta",
+            "assets/thebetweenlands/textures/blocks/dungeon_door_combination_front.png",
+            "assets/thebetweenlands/textures/blocks/dungeon_wall_candle.png",
+            "assets/thebetweenlands/textures/blocks/dungeon_wall_candle_unlit.png",
+            "assets/thebetweenlands/textures/blocks/edge_leaf.png",
+            "assets/thebetweenlands/textures/blocks/edge_shroom.png",
+            "assets/thebetweenlands/textures/blocks/energy_barrier_mud.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_brown_rust_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_cadmium_green_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_camelot_magenta_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_caribbean_green_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_champagne_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_dull_lavender_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_elm_cyan_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_lavender_blue_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_maroon_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_midnight_purple_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_pewter_grey_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_raisin_black_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_saffron_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_shadow_green_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_sushi_green_0.png",
+            "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_vivid_tangerine_0.png",
+            "assets/thebetweenlands/textures/blocks/giant_root_plank_door_bottom.png",
+            "assets/thebetweenlands/textures/blocks/giant_root_plank_door_top.png",
+            "assets/thebetweenlands/textures/blocks/giant_root_plank_door_treated_bottom.png",
+            "assets/thebetweenlands/textures/blocks/giant_root_plank_door_treated_top.png",
+            "assets/thebetweenlands/textures/blocks/giant_root_plank_trapdoor.png",
+            "assets/thebetweenlands/textures/blocks/giant_root_plank_trapdoor_treated.png",
+            "assets/thebetweenlands/textures/blocks/giant_root_planks.png",
+            "assets/thebetweenlands/textures/blocks/giant_root_planks_treated.png",
+            "assets/thebetweenlands/textures/blocks/glowing_betweenstone_tile.png.mcmeta",
+            "assets/thebetweenlands/textures/blocks/glowing_goop.png",
+            "assets/thebetweenlands/textures/blocks/hearthgrove_plank_door_bottom.png",
+            "assets/thebetweenlands/textures/blocks/hearthgrove_plank_door_top.png",
+            "assets/thebetweenlands/textures/blocks/hearthgrove_plank_door_treated_bottom.png",
+            "assets/thebetweenlands/textures/blocks/hearthgrove_plank_door_treated_top.png",
+            "assets/thebetweenlands/textures/blocks/hearthgrove_plank_trapdoor.png",
+            "assets/thebetweenlands/textures/blocks/hearthgrove_plank_trapdoor_treated.png",
+            "assets/thebetweenlands/textures/blocks/hearthgrove_planks.png",
+            "assets/thebetweenlands/textures/blocks/hearthgrove_planks_treated.png",
+            "assets/thebetweenlands/textures/blocks/item_frame.png",
+            "assets/thebetweenlands/textures/blocks/item_frame_bg.png",
+            "assets/thebetweenlands/textures/blocks/lantern_paper_1.png",
+            "assets/thebetweenlands/textures/blocks/lantern_paper_2.png",
+            "assets/thebetweenlands/textures/blocks/lantern_paper_3.png",
+            "assets/thebetweenlands/textures/blocks/lantern_rope.png",
+            "assets/thebetweenlands/textures/blocks/lattice.png",
+            "assets/thebetweenlands/textures/blocks/lattice_fine.png",
+            "assets/thebetweenlands/textures/blocks/leaves_hearthgrove_tree.png",
+            "assets/thebetweenlands/textures/blocks/leaves_nibbletwig_tree.png",
+            "assets/thebetweenlands/textures/blocks/leaves_spirit_tree_bottom.png",
+            "assets/thebetweenlands/textures/blocks/leaves_spirit_tree_middle.png",
+            "assets/thebetweenlands/textures/blocks/leaves_spirit_tree_top.png",
+            "assets/thebetweenlands/textures/blocks/leaves_spirit_tree_top_top.png",
+            "assets/thebetweenlands/textures/blocks/leaves_weedwood_bush_infested_1.png",
+            "assets/thebetweenlands/textures/blocks/leaves_weedwood_bush_infested_2.png",
+            "assets/thebetweenlands/textures/blocks/leaves_weedwood_bush_infested_3.png",
+            "assets/thebetweenlands/textures/blocks/leaves_weedwood_bush_infested_4.png",
+            "assets/thebetweenlands/textures/blocks/lens_case_inner.png",
+            "assets/thebetweenlands/textures/blocks/lens_case_side.png",
+            "assets/thebetweenlands/textures/blocks/lens_supports.png",
+            "assets/thebetweenlands/textures/blocks/lense_crystal.png",
+            "assets/thebetweenlands/textures/blocks/log_hearthgrove.png",
+            "assets/thebetweenlands/textures/blocks/log_hearthgrove_tarred.png",
+            "assets/thebetweenlands/textures/blocks/log_hearthgrove_top.png",
+            "assets/thebetweenlands/textures/blocks/log_nibbletwig_1.png",
+            "assets/thebetweenlands/textures/blocks/log_nibbletwig_2.png",
+            "assets/thebetweenlands/textures/blocks/log_nibbletwig_3.png",
+            "assets/thebetweenlands/textures/blocks/log_nibbletwig_4.png",
+            "assets/thebetweenlands/textures/blocks/log_nibbletwig_top.png",
+            "assets/thebetweenlands/textures/blocks/log_spirit_tree.png",
+            "assets/thebetweenlands/textures/blocks/log_spirit_tree_carved_1.png",
+            "assets/thebetweenlands/textures/blocks/log_spirit_tree_carved_2.png",
+            "assets/thebetweenlands/textures/blocks/log_spirit_tree_carved_3.png",
+            "assets/thebetweenlands/textures/blocks/log_weedwood_1.png",
+            "assets/thebetweenlands/textures/blocks/log_weedwood_2.png",
+            "assets/thebetweenlands/textures/blocks/log_weedwood_3.png",
+            "assets/thebetweenlands/textures/blocks/log_weedwood_4.png",
+            "assets/thebetweenlands/textures/blocks/log_weedwood_5.png",
+            "assets/thebetweenlands/textures/blocks/log_weedwood_6.png",
+            "assets/thebetweenlands/textures/blocks/log_weedwood_7.png",
+            "assets/thebetweenlands/textures/blocks/log_weedwood_8.png",
+            "assets/thebetweenlands/textures/blocks/log_weedwood_bark_spook.png",
+            "assets/thebetweenlands/textures/blocks/log_weedwood_spook.png",
+            "assets/thebetweenlands/textures/blocks/moss.png",
+            "assets/thebetweenlands/textures/blocks/moss_transparent.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_alcove_0.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_alcove_1.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_alcove_2.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_alcove_3.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_alcove_4.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_roof.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_brown_rust.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_cadmium_green.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_camelot_magenta.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_caribbean_green.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_champagne.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_dull_lavender.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_elm_cyan.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_lavender_blue.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_maroon.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_midnight_purple.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_pewter_grey.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_raisin_black.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_saffron.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_shadow_green.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_sushi_green.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_vivid_tangerine.png",
+            "assets/thebetweenlands/textures/blocks/mud_brick_spike_block_inactive_top.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_carved.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_carved_decay_1.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_carved_decay_2.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_carved_decay_3.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_carved_decay_4.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_carved_edge.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_carved_edge_decay_1.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_carved_edge_decay_2.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_carved_edge_decay_3.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_carved_edge_decay_4.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_climbable_front.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_decay_1.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_decay_2.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_decay_3.png",
+            "assets/thebetweenlands/textures/blocks/mud_bricks_decay_4.png",
+            "assets/thebetweenlands/textures/blocks/mud_flower_pot_candle.png",
+            "assets/thebetweenlands/textures/blocks/mud_flower_pot_candle_unlit.png",
+            "assets/thebetweenlands/textures/blocks/mud_tiles.png",
+            "assets/thebetweenlands/textures/blocks/mud_tiles_cracked.png",
+            "assets/thebetweenlands/textures/blocks/mud_tiles_cracked_decay_island.png",
+            "assets/thebetweenlands/textures/blocks/mud_tiles_cracked_decay_news.png",
+            "assets/thebetweenlands/textures/blocks/mud_tiles_decay_island.png",
+            "assets/thebetweenlands/textures/blocks/mud_tiles_decay_news.png",
+            "assets/thebetweenlands/textures/blocks/mud_tiles_spike_block_inactive_top.png",
+            "assets/thebetweenlands/textures/blocks/mud_tower_beam_tube_inner.png",
+            "assets/thebetweenlands/textures/blocks/mud_tower_beam_tube_lens_part.png",
+            "assets/thebetweenlands/textures/blocks/mud_tower_beam_tube_sides.png",
+            "assets/thebetweenlands/textures/blocks/mud_tower_beam_tube_top_bottom.png",
+            "assets/thebetweenlands/textures/blocks/mud_tower_brazier.png",
+            "assets/thebetweenlands/textures/blocks/nibbletwig_plank_door_bottom.png",
+            "assets/thebetweenlands/textures/blocks/nibbletwig_plank_door_top.png",
+            "assets/thebetweenlands/textures/blocks/nibbletwig_plank_door_treated_bottom.png",
+            "assets/thebetweenlands/textures/blocks/nibbletwig_plank_door_treated_top.png",
+            "assets/thebetweenlands/textures/blocks/nibbletwig_plank_trapdoor.png",
+            "assets/thebetweenlands/textures/blocks/nibbletwig_plank_trapdoor_treated.png",
+            "assets/thebetweenlands/textures/blocks/nibbletwig_planks.png",
+            "assets/thebetweenlands/textures/blocks/nibbletwig_planks_treated.png",
+            "assets/thebetweenlands/textures/blocks/offering_table.png",
+            "assets/thebetweenlands/textures/blocks/pearl_block.png",
+            "assets/thebetweenlands/textures/blocks/peat_smouldering.png",
+            "assets/thebetweenlands/textures/blocks/peat_smouldering.png.mcmeta",
+            "assets/thebetweenlands/textures/blocks/reed_mat.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_brown_rust.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_cadmium_green.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_camelot_magenta.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_caribbean_green.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_champagne.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_dull_lavender.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_elm_cyan.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_lavender_blue.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_maroon.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_midnight_purple.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_pewter_grey.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_raisin_black.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_saffron.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_shadow_green.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_sushi_green.png",
+            "assets/thebetweenlands/textures/blocks/reed_mat_colored_vivid_tangerine.png",
+            "assets/thebetweenlands/textures/blocks/root_pod.png",
+            "assets/thebetweenlands/textures/blocks/rotbulb.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_1.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_10.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_11.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_12.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_13.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_14.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_15.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_16.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_2.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_3.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_4.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_5.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_6.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_7.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_8.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_carved_9.png",
+            "assets/thebetweenlands/textures/blocks/rotten_bark_rotated.png",
+            "assets/thebetweenlands/textures/blocks/rotten_plank_door_bottom.png",
+            "assets/thebetweenlands/textures/blocks/rotten_plank_door_top.png",
+            "assets/thebetweenlands/textures/blocks/rotten_plank_door_treated_bottom.png",
+            "assets/thebetweenlands/textures/blocks/rotten_plank_door_treated_top.png",
+            "assets/thebetweenlands/textures/blocks/rotten_plank_trapdoor.png",
+            "assets/thebetweenlands/textures/blocks/rotten_plank_trapdoor_treated.png",
+            "assets/thebetweenlands/textures/blocks/rotten_planks.png",
+            "assets/thebetweenlands/textures/blocks/rotten_planks_treated.png",
+            "assets/thebetweenlands/textures/blocks/rubber_block.png",
+            "assets/thebetweenlands/textures/blocks/rubber_tree_plank_door_treated_bottom.png",
+            "assets/thebetweenlands/textures/blocks/rubber_tree_plank_door_treated_top.png",
+            "assets/thebetweenlands/textures/blocks/rubber_tree_plank_trapdoor_treated.png",
+            "assets/thebetweenlands/textures/blocks/rubber_tree_planks_treated.png",
+            "assets/thebetweenlands/textures/blocks/samite_brown_rust.png",
+            "assets/thebetweenlands/textures/blocks/samite_cadmium_green.png",
+            "assets/thebetweenlands/textures/blocks/samite_camelot_magenta.png",
+            "assets/thebetweenlands/textures/blocks/samite_caribbean_green.png",
+            "assets/thebetweenlands/textures/blocks/samite_champagne.png",
+            "assets/thebetweenlands/textures/blocks/samite_dull_lavender.png",
+            "assets/thebetweenlands/textures/blocks/samite_elm_cyan.png",
+            "assets/thebetweenlands/textures/blocks/samite_lavender_blue.png",
+            "assets/thebetweenlands/textures/blocks/samite_maroon.png",
+            "assets/thebetweenlands/textures/blocks/samite_midnight_purple.png",
+            "assets/thebetweenlands/textures/blocks/samite_pewter_grey.png",
+            "assets/thebetweenlands/textures/blocks/samite_raisin_black.png",
+            "assets/thebetweenlands/textures/blocks/samite_saffron.png",
+            "assets/thebetweenlands/textures/blocks/samite_shadow_green.png",
+            "assets/thebetweenlands/textures/blocks/samite_sushi_green.png",
+            "assets/thebetweenlands/textures/blocks/samite_vivid_tangerine.png",
+            "assets/thebetweenlands/textures/blocks/sapling_hearthgrove.png",
+            "assets/thebetweenlands/textures/blocks/sapling_nibbletwig.png",
+            "assets/thebetweenlands/textures/blocks/sapling_spirit_tree.png",
+            "assets/thebetweenlands/textures/blocks/scabyst_block.png",
+            "assets/thebetweenlands/textures/blocks/scabyst_bricks.png",
+            "assets/thebetweenlands/textures/blocks/scabyst_chiseled_1.png",
+            "assets/thebetweenlands/textures/blocks/scabyst_chiseled_2.png",
+            "assets/thebetweenlands/textures/blocks/scabyst_chiseled_3.png",
+            "assets/thebetweenlands/textures/blocks/scabyst_door_bottom.png",
+            "assets/thebetweenlands/textures/blocks/scabyst_door_top.png",
+            "assets/thebetweenlands/textures/blocks/scabyst_pitstone_dotted.png",
+            "assets/thebetweenlands/textures/blocks/scabyst_pitstone_horizontal.png",
+            "assets/thebetweenlands/textures/blocks/scabyst_trapdoor.png",
+            "assets/thebetweenlands/textures/blocks/simulacrum_deepman_1.png",
+            "assets/thebetweenlands/textures/blocks/simulacrum_deepman_2.png",
+            "assets/thebetweenlands/textures/blocks/simulacrum_deepman_3.png",
+            "assets/thebetweenlands/textures/blocks/simulacrum_lake_cavern_1.png",
+            "assets/thebetweenlands/textures/blocks/simulacrum_lake_cavern_2.png",
+            "assets/thebetweenlands/textures/blocks/simulacrum_lake_cavern_3.png",
+            "assets/thebetweenlands/textures/blocks/simulacrum_rootman_1.png",
+            "assets/thebetweenlands/textures/blocks/simulacrum_rootman_2.png",
+            "assets/thebetweenlands/textures/blocks/simulacrum_rootman_3.png",
+            "assets/thebetweenlands/textures/blocks/string_roots.png",
+            "assets/thebetweenlands/textures/blocks/string_roots_bottom.png",
+            "assets/thebetweenlands/textures/blocks/sulfur_block.png",
+            "assets/thebetweenlands/textures/blocks/weak_betweenstone_tiles.png",
+            "assets/thebetweenlands/textures/blocks/weak_mossy_betweenstone_tiles.png",
+            "assets/thebetweenlands/textures/blocks/weak_polished_limestone.png",
+            "assets/thebetweenlands/textures/blocks/weak_smooth_cragrock.png",
+            "assets/thebetweenlands/textures/blocks/weedwood_door_treated_bottom.png",
+            "assets/thebetweenlands/textures/blocks/weedwood_door_treated_top.png",
+            "assets/thebetweenlands/textures/blocks/weedwood_planks_treated.png",
+            "assets/thebetweenlands/textures/blocks/weedwood_trapdoor_treated.png",
+            "assets/thebetweenlands/textures/blocks/wooden_support_beam_rotten_1.png",
+            "assets/thebetweenlands/textures/blocks/wooden_support_beam_rotten_2.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_top.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_top_decay_1.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_top_decay_2.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_top_decay_3.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_top_decay_4.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_top_decay_full.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_vertical.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_vertical_decay_1.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_vertical_decay_2.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_vertical_decay_3.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_vertical_decay_4.png",
+            "assets/thebetweenlands/textures/blocks/worm_pillar_vertical_decay_full.png",
+            "assets/thebetweenlands/textures/entity/*",
+            "assets/thebetweenlands/textures/environment/**",
+            "assets/thebetweenlands/textures/gui/censer.png",
+            "assets/thebetweenlands/textures/gui/draeton_burner.png",
+            "assets/thebetweenlands/textures/gui/draeton_upgrades_0.png",
+            "assets/thebetweenlands/textures/gui/draeton_upgrades_1.png",
+            "assets/thebetweenlands/textures/gui/draeton_upgrades_2.png",
+            "assets/thebetweenlands/textures/gui/draeton_upgrades_3.png",
+            "assets/thebetweenlands/textures/gui/spirit_tree_face_large_mask_overlay.png",
+            "assets/thebetweenlands/textures/gui/spirit_tree_face_large_mask_overlay_side.png",
+            "assets/thebetweenlands/textures/gui/spirit_tree_face_small_mask_overlay.png",
+            "assets/thebetweenlands/textures/gui/spirit_tree_face_small_mask_overlay_side.png",
+            "assets/thebetweenlands/textures/gui/overlay/ring_of_dispersion_indicator_overlay.png",
+            "assets/thebetweenlands/textures/items/anadia_meat_cooked.png",
+            "assets/thebetweenlands/textures/items/anadia_meat_raw.png",
+            "assets/thebetweenlands/textures/items/anadia_remains.png",
+            "assets/thebetweenlands/textures/items/ancient_battle_axe_corrodible.png",
+            "assets/thebetweenlands/textures/items/barnacle.png",
+            "assets/thebetweenlands/textures/items/barnacle_cooked.png",
+            "assets/thebetweenlands/textures/items/barnacle_larvae.png",
+            "assets/thebetweenlands/textures/items/betweenstone_pebble.png",
+            "assets/thebetweenlands/textures/items/bone_wayfinder.png",
+            "assets/thebetweenlands/textures/items/chirobarb_erupter.png",
+            "assets/thebetweenlands/textures/items/chiromaw_barb.png",
+            "assets/thebetweenlands/textures/items/chiromaw_egg.png",
+            "assets/thebetweenlands/textures/items/chiromaw_tame.png",
+            "assets/thebetweenlands/textures/items/chiromaw_tame_lightning.png",
+            "assets/thebetweenlands/textures/items/cooked_snail_egg.png",
+            "assets/thebetweenlands/textures/items/cremains.png",
+            "assets/thebetweenlands/textures/items/door_giant_root.png",
+            "assets/thebetweenlands/textures/items/door_giant_root_treated.png",
+            "assets/thebetweenlands/textures/items/door_hearthgrove.png",
+            "assets/thebetweenlands/textures/items/door_hearthgrove_treated.png",
+            "assets/thebetweenlands/textures/items/door_nibbletwig.png",
+            "assets/thebetweenlands/textures/items/door_nibbletwig_treated.png",
+            "assets/thebetweenlands/textures/items/door_rotten.png",
+            "assets/thebetweenlands/textures/items/door_rotten_treated.png",
+            "assets/thebetweenlands/textures/items/door_rubber_treated.png",
+            "assets/thebetweenlands/textures/items/door_scabyst.png",
+            "assets/thebetweenlands/textures/items/door_weedwood_treated.png",
+            "assets/thebetweenlands/textures/items/draeton_balloon.png",
+            "assets/thebetweenlands/textures/items/draeton_burner.png",
+            "assets/thebetweenlands/textures/items/dragonfly.png",
+            "assets/thebetweenlands/textures/items/dye_brown_rust.png",
+            "assets/thebetweenlands/textures/items/dye_cadmium_green.png",
+            "assets/thebetweenlands/textures/items/dye_camelot_magenta.png",
+            "assets/thebetweenlands/textures/items/dye_caribbean_green.png",
+            "assets/thebetweenlands/textures/items/dye_champagne.png",
+            "assets/thebetweenlands/textures/items/dye_dull_lavender.png",
+            "assets/thebetweenlands/textures/items/dye_elm_cyan.png",
+            "assets/thebetweenlands/textures/items/dye_lavender_blue.png",
+            "assets/thebetweenlands/textures/items/dye_maroon.png",
+            "assets/thebetweenlands/textures/items/dye_midnight_purple.png",
+            "assets/thebetweenlands/textures/items/dye_pewter_grey.png",
+            "assets/thebetweenlands/textures/items/dye_raisin_black.png",
+            "assets/thebetweenlands/textures/items/dye_saffron.png",
+            "assets/thebetweenlands/textures/items/dye_shadow_green.png",
+            "assets/thebetweenlands/textures/items/dye_sushi_green.png",
+            "assets/thebetweenlands/textures/items/dye_vivid_tangerine.png",
+            "assets/thebetweenlands/textures/items/item_frame.png",
+            "assets/thebetweenlands/textures/items/item_frame_bg.png",
+            "assets/thebetweenlands/textures/items/lurker_skin_patch.png",
+            "assets/thebetweenlands/textures/items/mire_scramble.png",
+            "assets/thebetweenlands/textures/items/mire_snail_egg.png",
+            "assets/thebetweenlands/textures/items/nibblestick.png",
+            "assets/thebetweenlands/textures/items/octine_nugget.png",
+            "assets/thebetweenlands/textures/items/olm_egg_cooked.png",
+            "assets/thebetweenlands/textures/items/olm_egg_raw.png",
+            "assets/thebetweenlands/textures/items/olmlette.png",
+            "assets/thebetweenlands/textures/items/olmlette_mixture.png",
+            "assets/thebetweenlands/textures/items/pearled_pear.png",
+            "assets/thebetweenlands/textures/items/predator_bow.png",
+            "assets/thebetweenlands/textures/items/predator_bow_0.png",
+            "assets/thebetweenlands/textures/items/predator_bow_1.png",
+            "assets/thebetweenlands/textures/items/predator_bow_2.png",
+            "assets/thebetweenlands/textures/items/puffshroom_tendril.png",
+            "assets/thebetweenlands/textures/items/puffshroom_tendril_smoked.png",
+            "assets/thebetweenlands/textures/items/rock_snot_pearl.png",
+            "assets/thebetweenlands/textures/items/root_pod.png",
+            "assets/thebetweenlands/textures/items/rune_door_key.png",
+            "assets/thebetweenlands/textures/items/sap_spit.png",
+            "assets/thebetweenlands/textures/items/shambler_tongue.png",
+            "assets/thebetweenlands/textures/items/silk_grub.png",
+            "assets/thebetweenlands/textures/items/silk_grub_cocoon.png",
+            "assets/thebetweenlands/textures/items/silk_mask.png",
+            "assets/thebetweenlands/textures/items/silk_thread.png",
+            "assets/thebetweenlands/textures/items/simple_slingshot.png",
+            "assets/thebetweenlands/textures/items/slimy_bone.png",
+            "assets/thebetweenlands/textures/items/sludge_worm_egg_sac.png",
+            "assets/thebetweenlands/textures/items/snot.png",
+            "assets/thebetweenlands/textures/items/snot_pod.png",
+            "assets/thebetweenlands/textures/items/spirit_fruit.png",
+            "assets/thebetweenlands/textures/items/spirit_tree_face_large_mask.png",
+            "assets/thebetweenlands/textures/items/spirit_tree_face_small_mask.png",
+            "assets/thebetweenlands/textures/items/spirit_tree_face_small_mask_animated.png",
+            "assets/thebetweenlands/textures/items/spirit_tree_face_small_mask_animated.png.mcmeta",
+            "assets/thebetweenlands/textures/items/sushi.png",
+            "assets/thebetweenlands/textures/items/syrmorite_nugget.png",
+            "assets/thebetweenlands/textures/items/undying_ember.png",
+            "assets/thebetweenlands/textures/items/urchin_spike.png",
+            "assets/thebetweenlands/textures/items/weedwood_stick.png",
+            "assets/thebetweenlands/textures/items/weeping_blue_petal_salad.png",
+            "assets/thebetweenlands/textures/items/shields/*",
+            "assets/thebetweenlands/textures/items/strictly_herblore/ground/ground_cryptweed.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/ground/ground_edge_leaf.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/ground/ground_edge_moss.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/ground/ground_edge_shroom.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/ground/ground_pale_grass.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/ground/ground_rotbulb.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/ground/ground_string_roots.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/plant_drops/cryptweed_blades.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/plant_drops/edge_leaf_item.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/plant_drops/edge_moss_clump.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/plant_drops/edge_shroom_gills.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/plant_drops/pale_grass_blades.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/plant_drops/rotbulb_stalk.png",
+            "assets/thebetweenlands/textures/items/strictly_herblore/plant_drops/string_root_fibres.png",
+            "assets/thebetweenlands/textures/particle/beam.png",
+            "assets/thebetweenlands/textures/particle/fly.png",
+            "assets/thebetweenlands/textures/particle/rain_1.png",
+            "assets/thebetweenlands/textures/particle/rain_2.png",
+            "assets/thebetweenlands/textures/particle/rain_3.png",
+            "assets/thebetweenlands/textures/particle/rain_4.png",
+            "assets/thebetweenlands/textures/particle/silk_moth.png",
+            "assets/thebetweenlands/textures/particle/sonic_scream.png",
+            "assets/thebetweenlands/textures/particle/sonic_scream.png.mcmeta",
+            "assets/thebetweenlands/textures/particle/swarm_1.png",
+            "assets/thebetweenlands/textures/particle/swarm_2.png",
+            "assets/thebetweenlands/textures/particle/swarm_3.png",
+            "assets/thebetweenlands/textures/particle/swarm_4.png",
+            "assets/thebetweenlands/textures/particle/swarm_4_emissive.png",
+            "assets/thebetweenlands/textures/particle/swarm_5.png",
+            "assets/thebetweenlands/textures/particle/swarm_5_emissive.png",
+            "assets/thebetweenlands/textures/particle/block/loot_urn_particle.png",
+            "assets/thebetweenlands/textures/particle/block/mud_tower_beam_origin_particle.png",
+            "assets/thebetweenlands/textures/particle/block/simulacrum_deepman_particle.png",
+            "assets/thebetweenlands/textures/particle/block/simulacrum_lake_cavern_particle.png",
+            "assets/thebetweenlands/textures/particle/block/simulacrum_rootman_particle.png",
+            "assets/thebetweenlands/textures/particle/item/**",
+            "assets/thebetweenlands/textures/tiles/censer.png",
+            "assets/thebetweenlands/textures/tiles/dungeon_door_runes.png",
+            "assets/thebetweenlands/textures/tiles/mothhouse_0.png",
+            "assets/thebetweenlands/textures/tiles/mothhouse_1.png",
+            "assets/thebetweenlands/textures/tiles/mothhouse_2.png",
+            "assets/thebetweenlands/textures/tiles/mothhouse_3.png",
+            "assets/thebetweenlands/textures/tiles/mud_brick_spike_block_active_top.png",
+            "assets/thebetweenlands/textures/tiles/mud_loot_pot_1.png",
+            "assets/thebetweenlands/textures/tiles/mud_loot_pot_2.png",
+            "assets/thebetweenlands/textures/tiles/mud_loot_pot_3.png",
+            "assets/thebetweenlands/textures/tiles/mud_tiles_spike_block_active_top.png",
+            "assets/thebetweenlands/textures/tiles/prism_mirror.png",
+            "assets/thebetweenlands/textures/tiles/puffshroom.png",
+            "assets/thebetweenlands/textures/tiles/rune_overlay_1.png",
+            "assets/thebetweenlands/textures/tiles/rune_overlay_2.png",
+            "assets/thebetweenlands/textures/tiles/rune_overlay_3.png",
+            "assets/thebetweenlands/textures/tiles/rune_overlay_4.png",
+            "assets/thebetweenlands/textures/tiles/rune_overlay_5.png",
+            "assets/thebetweenlands/textures/tiles/rune_overlay_6.png",
+            "assets/thebetweenlands/textures/tiles/rune_overlay_7.png",
+            "assets/thebetweenlands/textures/tiles/rune_overlay_8.png",
+            "assets/thebetweenlands/textures/tiles/spike_block_spikes_1.png",
+            "assets/thebetweenlands/textures/tiles/spike_block_spikes_2.png",
+            "assets/thebetweenlands/textures/tiles/waystone_active.png",
+            "assets/thebetweenlands/textures/tiles/waystone_grass.png",
+            "assets/thebetweenlands/textures/tiles/waystone_inactive.png",
+            "assets/thebetweenlands/textures/tiles/wind_chime.png"
+          ],
+          "exclude": [
+            "assets/thebetweenlands/sounds/altar.ogg",
+            "assets/thebetweenlands/sounds/anadia_lost.ogg",
+            "assets/thebetweenlands/sounds/anadia_treasure_collected.ogg",
+            "assets/thebetweenlands/sounds/anadia_won.ogg",
+            "assets/thebetweenlands/sounds/angler_attack_1.ogg",
+            "assets/thebetweenlands/sounds/angler_attack_2.ogg",
+            "assets/thebetweenlands/sounds/animator.ogg",
+            "assets/thebetweenlands/sounds/ashsprite_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/bl_fishing_cast.ogg",
+            "assets/thebetweenlands/sounds/bl_fishing_reel.ogg",
+            "assets/thebetweenlands/sounds/bl_fishing_rod_creak_1.ogg",
+            "assets/thebetweenlands/sounds/bl_fishing_rod_creak_2.ogg",
+            "assets/thebetweenlands/sounds/bl_fishing_rod_creak_3.ogg",
+            "assets/thebetweenlands/sounds/boat_creak.ogg",
+            "assets/thebetweenlands/sounds/boat_row_1.ogg",
+            "assets/thebetweenlands/sounds/boat_row_2.ogg",
+            "assets/thebetweenlands/sounds/boat_row_start_1.ogg",
+            "assets/thebetweenlands/sounds/boat_row_start_2.ogg",
+            "assets/thebetweenlands/sounds/brazier_light.ogg",
+            "assets/thebetweenlands/sounds/chain.ogg",
+            "assets/thebetweenlands/sounds/crumble.ogg",
+            "assets/thebetweenlands/sounds/damage_reduction.ogg",
+            "assets/thebetweenlands/sounds/dark_druid_death.ogg",
+            "assets/thebetweenlands/sounds/dark_druid_hit.ogg",
+            "assets/thebetweenlands/sounds/dark_druid_living_1.ogg",
+            "assets/thebetweenlands/sounds/dark_druid_living_2.ogg",
+            "assets/thebetweenlands/sounds/dragonfly.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_bite.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_death.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_emerge.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_hurt_4.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_hurt_5.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_lick.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_living_1.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_living_2.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_living_3.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_living_4.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_living_5.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_retch.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_scream.ogg",
+            "assets/thebetweenlands/sounds/dreadful_peat_mummy_swipe.ogg",
+            "assets/thebetweenlands/sounds/druid_chant.ogg",
+            "assets/thebetweenlands/sounds/druid_teleport.ogg",
+            "assets/thebetweenlands/sounds/fig.ogg",
+            "assets/thebetweenlands/sounds/fish_chop.ogg",
+            "assets/thebetweenlands/sounds/fishing_crab.ogg",
+            "assets/thebetweenlands/sounds/fishing_tackle_box_close.ogg",
+            "assets/thebetweenlands/sounds/fishing_tackle_box_open.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_death.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_hurt_4.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_living_1.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_living_2.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_living_3.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_nope.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_shield_down.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_summon_projectiles.ogg",
+            "assets/thebetweenlands/sounds/fortress_boss_teleport.ogg",
+            "assets/thebetweenlands/sounds/fortress_puzzle_cage_break.ogg",
+            "assets/thebetweenlands/sounds/fortress_puzzle_orb.ogg",
+            "assets/thebetweenlands/sounds/fortress_puzzle_sword.ogg",
+            "assets/thebetweenlands/sounds/fortress_teleport.ogg",
+            "assets/thebetweenlands/sounds/frog_death.ogg",
+            "assets/thebetweenlands/sounds/frog_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/frog_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/frog_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/frog_living_1.ogg",
+            "assets/thebetweenlands/sounds/frog_living_2.ogg",
+            "assets/thebetweenlands/sounds/frog_living_3.ogg",
+            "assets/thebetweenlands/sounds/frog_living_4.ogg",
+            "assets/thebetweenlands/sounds/gas_cloud_death.ogg",
+            "assets/thebetweenlands/sounds/gas_cloud_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/gas_cloud_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/gas_cloud_living_1.ogg",
+            "assets/thebetweenlands/sounds/gas_cloud_living_2.ogg",
+            "assets/thebetweenlands/sounds/gecko_death.ogg",
+            "assets/thebetweenlands/sounds/gecko_hide.ogg",
+            "assets/thebetweenlands/sounds/gecko_hurt.ogg",
+            "assets/thebetweenlands/sounds/gecko_living_1.ogg",
+            "assets/thebetweenlands/sounds/gecko_living_2.ogg",
+            "assets/thebetweenlands/sounds/gecko_living_3.ogg",
+            "assets/thebetweenlands/sounds/gecko_living_4.ogg",
+            "assets/thebetweenlands/sounds/gem_singer.ogg",
+            "assets/thebetweenlands/sounds/gem_singer_echo.ogg",
+            "assets/thebetweenlands/sounds/giant_toad_death.ogg",
+            "assets/thebetweenlands/sounds/giant_toad_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/giant_toad_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/giant_toad_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/giant_toad_living_1.ogg",
+            "assets/thebetweenlands/sounds/giant_toad_living_2.ogg",
+            "assets/thebetweenlands/sounds/giant_toad_living_3.ogg",
+            "assets/thebetweenlands/sounds/giant_toad_living_4.ogg",
+            "assets/thebetweenlands/sounds/grind.ogg",
+            "assets/thebetweenlands/sounds/grub_hub_mist.ogg",
+            "assets/thebetweenlands/sounds/grub_hub_suck.ogg",
+            "assets/thebetweenlands/sounds/ignite.ogg",
+            "assets/thebetweenlands/sounds/infuser_finished.ogg",
+            "assets/thebetweenlands/sounds/lurker_death.ogg",
+            "assets/thebetweenlands/sounds/lurker_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/lurker_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/lurker_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/lurker_hurt_4.ogg",
+            "assets/thebetweenlands/sounds/lurker_living_1.ogg",
+            "assets/thebetweenlands/sounds/lurker_living_2.ogg",
+            "assets/thebetweenlands/sounds/lurker_living_3.ogg",
+            "assets/thebetweenlands/sounds/lurker_living_4.ogg",
+            "assets/thebetweenlands/sounds/lurker_living_5.ogg",
+            "assets/thebetweenlands/sounds/mist_staff_cast.ogg",
+            "assets/thebetweenlands/sounds/mist_staff_vanish.ogg",
+            "assets/thebetweenlands/sounds/noise.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_charge.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_death.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_emerge.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_hurt_4.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_hurt_5.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_living_1.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_living_2.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_living_3.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_living_4.ogg",
+            "assets/thebetweenlands/sounds/peat_mummy_living_5.ogg",
+            "assets/thebetweenlands/sounds/portal_travel.ogg",
+            "assets/thebetweenlands/sounds/portal_trigger.ogg",
+            "assets/thebetweenlands/sounds/possessed_scream.ogg",
+            "assets/thebetweenlands/sounds/prime_wight_attack.ogg",
+            "assets/thebetweenlands/sounds/prime_wight_death.ogg",
+            "assets/thebetweenlands/sounds/prime_wight_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/prime_wight_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/prime_wight_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/prime_wight_hurt_4.ogg",
+            "assets/thebetweenlands/sounds/prime_wight_laugh.ogg",
+            "assets/thebetweenlands/sounds/prime_wight_spawn.ogg",
+            "assets/thebetweenlands/sounds/prime_wight_summon.ogg",
+            "assets/thebetweenlands/sounds/purifier.ogg",
+            "assets/thebetweenlands/sounds/pyrad_death.ogg",
+            "assets/thebetweenlands/sounds/pyrad_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/pyrad_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/pyrad_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/pyrad_living_1.ogg",
+            "assets/thebetweenlands/sounds/pyrad_living_2.ogg",
+            "assets/thebetweenlands/sounds/pyrad_living_3.ogg",
+            "assets/thebetweenlands/sounds/rejected.ogg",
+            "assets/thebetweenlands/sounds/rift_creak_1.ogg",
+            "assets/thebetweenlands/sounds/rift_creak_2.ogg",
+            "assets/thebetweenlands/sounds/rift_creak_3.ogg",
+            "assets/thebetweenlands/sounds/rift_open.ogg",
+            "assets/thebetweenlands/sounds/rope_grab.ogg",
+            "assets/thebetweenlands/sounds/rope_pull.ogg",
+            "assets/thebetweenlands/sounds/rope_swing.ogg",
+            "assets/thebetweenlands/sounds/rope_throw.ogg",
+            "assets/thebetweenlands/sounds/shockwave_sword.ogg",
+            "assets/thebetweenlands/sounds/silky_pebble_throw.ogg",
+            "assets/thebetweenlands/sounds/skull.ogg",
+            "assets/thebetweenlands/sounds/snail_death.ogg",
+            "assets/thebetweenlands/sounds/snail_hurt.ogg",
+            "assets/thebetweenlands/sounds/snail_living_1.ogg",
+            "assets/thebetweenlands/sounds/snail_living_2.ogg",
+            "assets/thebetweenlands/sounds/snapper_trap.ogg",
+            "assets/thebetweenlands/sounds/sorry.ogg",
+            "assets/thebetweenlands/sounds/spear_land.ogg",
+            "assets/thebetweenlands/sounds/spear_return_1.ogg",
+            "assets/thebetweenlands/sounds/spear_return_2.ogg",
+            "assets/thebetweenlands/sounds/spear_throw.ogg",
+            "assets/thebetweenlands/sounds/spike.ogg",
+            "assets/thebetweenlands/sounds/sporeling_death.ogg",
+            "assets/thebetweenlands/sounds/sporeling_hurt.ogg",
+            "assets/thebetweenlands/sounds/sporeling_living.ogg",
+            "assets/thebetweenlands/sounds/squish.ogg",
+            "assets/thebetweenlands/sounds/swamp_hag_death.ogg",
+            "assets/thebetweenlands/sounds/swamp_hag_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/swamp_hag_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/swamp_hag_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/swamp_hag_living_1.ogg",
+            "assets/thebetweenlands/sounds/swamp_hag_living_2.ogg",
+            "assets/thebetweenlands/sounds/swamp_hag_living_3.ogg",
+            "assets/thebetweenlands/sounds/swamp_hag_living_4.ogg",
+            "assets/thebetweenlands/sounds/tar_beast_death.ogg",
+            "assets/thebetweenlands/sounds/tar_beast_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/tar_beast_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/tar_beast_living_1.ogg",
+            "assets/thebetweenlands/sounds/tar_beast_living_2.ogg",
+            "assets/thebetweenlands/sounds/tar_beast_living_3.ogg",
+            "assets/thebetweenlands/sounds/tar_beast_step_1.ogg",
+            "assets/thebetweenlands/sounds/tar_beast_step_2.ogg",
+            "assets/thebetweenlands/sounds/tar_beast_step_3.ogg",
+            "assets/thebetweenlands/sounds/tar_beast_suck.ogg",
+            "assets/thebetweenlands/sounds/teleporter.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_berserker_charge.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_berserker_impact.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_berserker_living_1.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_berserker_living_2.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_berserker_living_3.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_berserker_living_4.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_death.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_melee_living_1.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_melee_living_2.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_melee_living_3.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_melee_living_4.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_step_1.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_step_2.ogg",
+            "assets/thebetweenlands/sounds/temple_guardian_step_3.ogg",
+            "assets/thebetweenlands/sounds/termite_living_1.ogg",
+            "assets/thebetweenlands/sounds/termite_living_2.ogg",
+            "assets/thebetweenlands/sounds/tribe_death.ogg",
+            "assets/thebetweenlands/sounds/tribe_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/tribe_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/tribe_hurt_3.ogg",
+            "assets/thebetweenlands/sounds/tribe_living_1.ogg",
+            "assets/thebetweenlands/sounds/tribe_living_2.ogg",
+            "assets/thebetweenlands/sounds/voodoo_doll.ogg",
+            "assets/thebetweenlands/sounds/wall_creep.ogg",
+            "assets/thebetweenlands/sounds/wight_attack_1.ogg",
+            "assets/thebetweenlands/sounds/wight_attack_2.ogg",
+            "assets/thebetweenlands/sounds/wight_attack_3.ogg",
+            "assets/thebetweenlands/sounds/wight_attack_4.ogg",
+            "assets/thebetweenlands/sounds/wight_attack_5.ogg",
+            "assets/thebetweenlands/sounds/wight_death.ogg",
+            "assets/thebetweenlands/sounds/wight_hurt_1.ogg",
+            "assets/thebetweenlands/sounds/wight_hurt_2.ogg",
+            "assets/thebetweenlands/sounds/wight_moan_1.ogg",
+            "assets/thebetweenlands/sounds/wight_moan_2.ogg",
+            "assets/thebetweenlands/sounds/wight_moan_3.ogg",
+            "assets/thebetweenlands/sounds/wight_moan_4.ogg",
+            "assets/thebetweenlands/sounds/worm_plop.ogg",
+            "assets/thebetweenlands/sounds/worm_throw_1.ogg",
+            "assets/thebetweenlands/sounds/worm_throw_2.ogg",
+            "assets/thebetweenlands/sounds/worm_throw_3.ogg",
+            "assets/thebetweenlands/sounds/ambience/ambient_blood_sky.ogg",
+            "assets/thebetweenlands/sounds/ambience/ambient_boat.ogg",
+            "assets/thebetweenlands/sounds/ambience/ambient_deep_waters.ogg",
+            "assets/thebetweenlands/sounds/ambience/ambient_dense_fog.ogg",
+            "assets/thebetweenlands/sounds/ambience/ambient_frosty.ogg",
+            "assets/thebetweenlands/sounds/ambience/ambient_snowfall.ogg",
+            "assets/thebetweenlands/sounds/ambience/ambient_spoopy.ogg",
+            "assets/thebetweenlands/sounds/ambience/water_ambience.ogg",
+            "assets/thebetweenlands/sounds/ambience/wight_fortress_ambience.ogg",
+            "assets/thebetweenlands/textures/entity/BLGreeblingCoracle-texturemap.png",
+            "assets/thebetweenlands/textures/entity/angler.png",
+            "assets/thebetweenlands/textures/entity/angler_glow.png",
+            "assets/thebetweenlands/textures/entity/angler_tooth_arrow.png",
+            "assets/thebetweenlands/textures/entity/barrishee_face.png",
+            "assets/thebetweenlands/textures/entity/basilisk_arrow.png",
+            "assets/thebetweenlands/textures/entity/blood_snail.png",
+            "assets/thebetweenlands/textures/entity/cave_fish_leader_glow.png",
+            "assets/thebetweenlands/textures/entity/chiromaw_glow.png",
+            "assets/thebetweenlands/textures/entity/chiromaw_matriarch_glow.png",
+            "assets/thebetweenlands/textures/entity/chiromaw_tame_lightning_glow.png",
+            "assets/thebetweenlands/textures/entity/dark_druid.png",
+            "assets/thebetweenlands/textures/entity/dark_druid_glow.png",
+            "assets/thebetweenlands/textures/entity/decay_pit_plug_glow.png",
+            "assets/thebetweenlands/textures/entity/decay_pit_target_glow.png",
+            "assets/thebetweenlands/textures/entity/dragon_fly.png",
+            "assets/thebetweenlands/textures/entity/dreadful_mummy.png",
+            "assets/thebetweenlands/textures/entity/emberling_glow.png",
+            "assets/thebetweenlands/textures/entity/firefly.png",
+            "assets/thebetweenlands/textures/entity/firefly_glow.png",
+            "assets/thebetweenlands/textures/entity/firefly_glow_overlay.png",
+            "assets/thebetweenlands/textures/entity/fish_hook.png",
+            "assets/thebetweenlands/textures/entity/fishing_spear.png",
+            "assets/thebetweenlands/textures/entity/fishing_spear_old.png",
+            "assets/thebetweenlands/textures/entity/fortress_boss.png",
+            "assets/thebetweenlands/textures/entity/frog_0.png",
+            "assets/thebetweenlands/textures/entity/frog_1.png",
+            "assets/thebetweenlands/textures/entity/frog_2.png",
+            "assets/thebetweenlands/textures/entity/frog_3.png",
+            "assets/thebetweenlands/textures/entity/frog_poison.png",
+            "assets/thebetweenlands/textures/entity/gallery_frame_empty_background.png",
+            "assets/thebetweenlands/textures/entity/gecko.png",
+            "assets/thebetweenlands/textures/entity/gecko_corrupted.png",
+            "assets/thebetweenlands/textures/entity/gecko_green.png",
+            "assets/thebetweenlands/textures/entity/gecko_pale.png",
+            "assets/thebetweenlands/textures/entity/gecko_red.png",
+            "assets/thebetweenlands/textures/entity/gecko_tan.png",
+            "assets/thebetweenlands/textures/entity/giant_toad.png",
+            "assets/thebetweenlands/textures/entity/grappling_hook_rope.png",
+            "assets/thebetweenlands/textures/entity/greebling_corpse.png",
+            "assets/thebetweenlands/textures/entity/leech_hungry.png",
+            "assets/thebetweenlands/textures/entity/lurker.png",
+            "assets/thebetweenlands/textures/entity/mire_snail.png",
+            "assets/thebetweenlands/textures/entity/mire_snail_egg.png",
+            "assets/thebetweenlands/textures/entity/octine_arrow.png",
+            "assets/thebetweenlands/textures/entity/peat_mummy.png",
+            "assets/thebetweenlands/textures/entity/player_decay.png",
+            "assets/thebetweenlands/textures/entity/poisoned_angler_tooth_arrow.png",
+            "assets/thebetweenlands/textures/entity/puffin.png",
+            "assets/thebetweenlands/textures/entity/pyrad.png",
+            "assets/thebetweenlands/textures/entity/pyrad_flame.png",
+            "assets/thebetweenlands/textures/entity/pyrad_glow.png",
+            "assets/thebetweenlands/textures/entity/ring_of_recruitment_overlay.png",
+            "assets/thebetweenlands/textures/entity/shock_arrow.png",
+            "assets/thebetweenlands/textures/entity/silt_crab.png",
+            "assets/thebetweenlands/textures/entity/sludge.png",
+            "assets/thebetweenlands/textures/entity/sludge_wall_jet_glow.png",
+            "assets/thebetweenlands/textures/entity/spirit_tree_face_large_glow.png",
+            "assets/thebetweenlands/textures/entity/spirit_tree_face_small_glow.png",
+            "assets/thebetweenlands/textures/entity/sporeling.png",
+            "assets/thebetweenlands/textures/entity/sporeling_glow.png",
+            "assets/thebetweenlands/textures/entity/swamp_hag.png",
+            "assets/thebetweenlands/textures/entity/swamp_hag_eyes.png",
+            "assets/thebetweenlands/textures/entity/tar_beast.png",
+            "assets/thebetweenlands/textures/entity/tar_beast_eyes.png",
+            "assets/thebetweenlands/textures/entity/tar_beast_overlay.png",
+            "assets/thebetweenlands/textures/entity/tarminion.png",
+            "assets/thebetweenlands/textures/entity/tarminion_overlay.png",
+            "assets/thebetweenlands/textures/entity/termite.png",
+            "assets/thebetweenlands/textures/entity/volarkite.png",
+            "assets/thebetweenlands/textures/entity/volatile_soul_trail.png",
+            "assets/thebetweenlands/textures/entity/volatile_soul_trail.png.mcmeta",
+            "assets/thebetweenlands/textures/entity/wall_hole_overlay.png",
+            "assets/thebetweenlands/textures/entity/weedwood_rowboat.png",
+            "assets/thebetweenlands/textures/entity/weedwood_rowboat_tar_overlay.png",
+            "assets/thebetweenlands/textures/entity/weedwood_rowboat_tarred.png",
+            "assets/thebetweenlands/textures/entity/wight.png",
+            "assets/thebetweenlands/textures/entity/wight_face.png",
+            "assets/thebetweenlands/textures/entity/wight_frosty.png",
+            "assets/thebetweenlands/textures/entity/wight_nether.png",
+            "assets/thebetweenlands/textures/items/shields/joke_shield.png"
+          ],
+          "remap": [
+            {
+              "from": "assets/thebetweenlands/sounds/",
+              "to": "assets/wodblbackport/sounds/"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/",
+              "to": "assets/wodblbackport/sounds/"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/ambient_cave.ogg",
+              "to": "assets/thebetweenlands/sounds/ambience/CaveAmbience.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/ambient_cave_spook_1.ogg",
+              "to": "assets/wodblbackport/sounds/them_whisper_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/ambient_cave_spook_2.ogg",
+              "to": "assets/wodblbackport/sounds/them_whisper_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/ambient_cave_spook_3.ogg",
+              "to": "assets/wodblbackport/sounds/them_whisper_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/ambient_floating_island.ogg",
+              "to": "assets/thebetweenlands/sounds/ambience/FloatingIslandAmbience.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/ambient_swamp.ogg",
+              "to": "assets/thebetweenlands/sounds/ambience/SwampAmbience.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/ambient_swamp_dense_fog.ogg",
+              "to": "assets/thebetweenlands/sounds/ambience/SwampDenseFogAmbience.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/lightning_1.ogg",
+              "to": "assets/wodblbackport/sounds/bl_lightning_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/lightning_2.ogg",
+              "to": "assets/wodblbackport/sounds/bl_lightning_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/lightning_3.ogg",
+              "to": "assets/wodblbackport/sounds/bl_lightning_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/sludge_worm_dungeon_ambience.ogg",
+              "to": "assets/thebetweenlands/sounds/ambience/SludgeWormDungeonAmbience.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/thunder_1.ogg",
+              "to": "assets/wodblbackport/sounds/bl_thunder_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/thunder_2.ogg",
+              "to": "assets/wodblbackport/sounds/bl_thunder_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/thunder_3.ogg",
+              "to": "assets/wodblbackport/sounds/bl_thunder_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/thunder_4.ogg",
+              "to": "assets/wodblbackport/sounds/bl_thunder_4.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/ambience/thunder_5.ogg",
+              "to": "assets/wodblbackport/sounds/bl_thunder_5.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/boss/",
+              "to": "assets/wodblbackport/sounds/boss/"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chimes_auroras.ogg",
+              "to": "assets/wodblbackport/sounds/chimes/chimes_auroras.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chimes_blood_sky.ogg",
+              "to": "assets/wodblbackport/sounds/chimes/chimes_blood_sky.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chimes_dense_fog.ogg",
+              "to": "assets/wodblbackport/sounds/chimes/chimes_dense_fog.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chimes_heavy_rain.ogg",
+              "to": "assets/wodblbackport/sounds/chimes/chimes_heavy_rain.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chimes_rift.ogg",
+              "to": "assets/wodblbackport/sounds/chimes/chimes_rift.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chimes_snowfall.ogg",
+              "to": "assets/wodblbackport/sounds/chimes/chimes_snowfall.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chimes_thunderstorm.ogg",
+              "to": "assets/wodblbackport/sounds/chimes/chimes_thunderstorm.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chimes_wind_1.ogg",
+              "to": "assets/wodblbackport/sounds/chimes/chimes_wind_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chimes_wind_2.ogg",
+              "to": "assets/wodblbackport/sounds/chimes/chimes_wind_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chimes_wind_3.ogg",
+              "to": "assets/wodblbackport/sounds/chimes/chimes_wind_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_eat_1.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_eat_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_eat_2.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_eat_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_eat_3.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_eat_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_egg_1.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_egg_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_egg_2.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_egg_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_egg_3.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_egg_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_egg_4.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_egg_4.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_egg_5.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_egg_5.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_evolve.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_evolve.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hatch_1.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hatch_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hatch_2.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hatch_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hatch_3.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hatch_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hungry_1.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hungry_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hungry_10.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hungry_10.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hungry_2.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hungry_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hungry_3.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hungry_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hungry_4.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hungry_4.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hungry_5.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hungry_5.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hungry_6.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hungry_6.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hungry_7.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hungry_7.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hungry_8.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hungry_8.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_hungry_9.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_hungry_9.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_living_1.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_living_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_living_2.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_living_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_living_3.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_living_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_living_4.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_living_4.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/chirobaby_no.ogg",
+              "to": "assets/wodblbackport/sounds/chiromaw/chirobaby_no.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_anchor.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_anchor.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_burner.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_burner.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_damage_1.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_damage_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_damage_2.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_damage_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_damage_3.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_damage_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_damage_4.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_damage_4.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_leak_1.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_leak_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_leak_2.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_leak_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_plug.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_plug.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_pop.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_pop.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_pulley.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_pulley.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_turn_1.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_turn_1.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_turn_2.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_turn_2.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_turn_3.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_turn_3.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_turn_4.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_turn_4.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/draeton_turn_5.ogg",
+              "to": "assets/wodblbackport/sounds/draeton/draeton_turn_5.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/music/",
+              "to": "assets/wodblbackport/sounds/music/"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/portal.ogg",
+              "to": "assets/wodblbackport/sounds/simulacrum_hum.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/sounds/puff_shroom.ogg",
+              "to": "assets/wodblbackport/sounds/misc/puff_shroom.ogg"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/armor/silk_mask.png",
+              "to": "assets/wodblbackport/textures/armor/silk_mask.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/",
+              "to": "assets/wodblbackport/textures/blocks/mud_dungeon/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/amate_paper_pane_1_ct_0.png",
+              "to": "assets/wodblbackport/textures/blocks/amate/amate_paper_pane_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/amate_paper_pane_2.png",
+              "to": "assets/wodblbackport/textures/blocks/amate/amate_paper_pane_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/amate_paper_pane_3.png",
+              "to": "assets/wodblbackport/textures/blocks/amate/amate_paper_pane_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/barnacle_1.png",
+              "to": "assets/wodblbackport/textures/blocks/barnacle_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/barnacle_2.png",
+              "to": "assets/wodblbackport/textures/blocks/barnacle_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/barnacle_3.png",
+              "to": "assets/wodblbackport/textures/blocks/barnacle_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/barnacle_4.png",
+              "to": "assets/wodblbackport/textures/blocks/barnacle_4.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/betweenstone_pebble_pile.png",
+              "to": "assets/wodblbackport/textures/blocks/betweenstone_pebble_pile.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/betweenstone_pebble_pile_water.png",
+              "to": "assets/wodblbackport/textures/blocks/betweenstone_pebble_pile_water.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/coarse_swamp_dirt.png",
+              "to": "assets/wodblbackport/textures/blocks/coarse_swamp_dirt.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/compacted_mud.png",
+              "to": "assets/wodblbackport/textures/blocks/compacted_mud.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/cragrock_bricks_cracked.png",
+              "to": "assets/wodblbackport/textures/blocks/cragrock_bricks_cracked.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/cragrock_bricks_mossy.png",
+              "to": "assets/wodblbackport/textures/blocks/cragrock_bricks_mossy.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/cragrock_tiles_cracked.png",
+              "to": "assets/wodblbackport/textures/blocks/cragrock_tiles_cracked.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/cragrock_tiles_mossy.png",
+              "to": "assets/wodblbackport/textures/blocks/cragrock_tiles_mossy.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/dead_grass_side.png",
+              "to": "assets/thebetweenlands/textures/blocks/deadGrassSide.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/dead_grass_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/deadGrassTop.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/diagonal_energy_barrier_ct_0.png.mcmeta",
+              "to": "assets/wodblbackport/textures/blocks/mud_dungeon/energy_barrier_mud.png.mcmeta"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_brown_rust_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_brown_rust_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_cadmium_green_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_cadmium_green_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_camelot_magenta_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_camelot_magenta_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_caribbean_green_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_caribbean_green_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_champagne_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_champagne_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_dull_lavender_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_dull_lavender_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_elm_cyan_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_elm_cyan_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_lavender_blue_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_lavender_blue_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_maroon_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_maroon_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_midnight_purple_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_midnight_purple_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_pewter_grey_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_pewter_grey_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_raisin_black_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_raisin_black_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_saffron_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_saffron_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_shadow_green_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_shadow_green_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_sushi_green_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_sushi_green_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/filtered_silt_glass_stained_vivid_tangerine_0.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/filtered_silt_glass_stained_vivid_tangerine_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/giant_root_plank_door_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_giantRoot_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/giant_root_plank_door_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_giantRoot_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/giant_root_plank_door_treated_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_giantRootTreated_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/giant_root_plank_door_treated_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_giantRootTreated_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/giant_root_plank_trapdoor.png",
+              "to": "assets/wodblbackport/textures/blocks/giantRoot/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/giant_root_plank_trapdoor_treated.png",
+              "to": "assets/wodblbackport/textures/blocks/giantRootTreated/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/giant_root_planks.png",
+              "to": "assets/thebetweenlands/textures/blocks/giantRootPlanks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/giant_root_planks_treated.png",
+              "to": "assets/thebetweenlands/textures/blocks/giantRootTreatedPlanks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/glowing_betweenstone_tile.png.mcmeta",
+              "to": "assets/wodblbackport/textures/blocks/silk/silk_grub_sticks.png.mcmeta"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/glowing_goop.png",
+              "to": "assets/wodblbackport/textures/blocks/glowing_goop.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/hearthgrove_plank_door_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_hearthgrove_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/hearthgrove_plank_door_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_hearthgrove_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/hearthgrove_plank_door_treated_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_hearthgroveTreated_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/hearthgrove_plank_door_treated_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_hearthgroveTreated_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/hearthgrove_plank_trapdoor.png",
+              "to": "assets/wodblbackport/textures/blocks/hearthgrove/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/hearthgrove_plank_trapdoor_treated.png",
+              "to": "assets/wodblbackport/textures/blocks/hearthgroveTreated/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/hearthgrove_planks.png",
+              "to": "assets/thebetweenlands/textures/blocks/hearthgrovePlanks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/hearthgrove_planks_treated.png",
+              "to": "assets/thebetweenlands/textures/blocks/hearthgroveTreatedPlanks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/lantern_paper_1.png",
+              "to": "assets/wodblbackport/textures/blocks/amate/lantern_paper_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/lantern_paper_2.png",
+              "to": "assets/wodblbackport/textures/blocks/amate/lantern_paper_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/lantern_paper_3.png",
+              "to": "assets/wodblbackport/textures/blocks/amate/lantern_paper_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/lantern_rope.png",
+              "to": "assets/wodblbackport/textures/blocks/amate/lantern_rope.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/lattice.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/lattice.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/lattice_fine.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/lattice_fine.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/leaves_hearthgrove_tree.png",
+              "to": "assets/wodblbackport/textures/blocks/hearthgrove/leaves_fancy.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/leaves_nibbletwig_tree.png",
+              "to": "assets/wodblbackport/textures/blocks/nibbletwig/leaves_fancy.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/leaves_spirit_tree_bottom.png",
+              "to": "assets/wodblbackport/textures/blocks/spirit_tree/leaves_spirit_tree_bottom.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/leaves_spirit_tree_middle.png",
+              "to": "assets/wodblbackport/textures/blocks/spirit_tree/leaves_spirit_tree_middle.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/leaves_spirit_tree_top.png",
+              "to": "assets/wodblbackport/textures/blocks/spirit_tree/leaves_spirit_tree_top.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/leaves_spirit_tree_top_top.png",
+              "to": "assets/wodblbackport/textures/blocks/spirit_tree/leaves_spirit_tree_top_top.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/leaves_weedwood_bush_infested_1.png",
+              "to": "assets/wodblbackport/textures/blocks/silk/leaves_weedwood_bush_infested_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/leaves_weedwood_bush_infested_2.png",
+              "to": "assets/wodblbackport/textures/blocks/silk/leaves_weedwood_bush_infested_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/leaves_weedwood_bush_infested_3.png",
+              "to": "assets/wodblbackport/textures/blocks/silk/leaves_weedwood_bush_infested_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/leaves_weedwood_bush_infested_4.png",
+              "to": "assets/wodblbackport/textures/blocks/silk/leaves_weedwood_bush_infested_4.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_hearthgrove.png",
+              "to": "assets/wodblbackport/textures/blocks/hearthgrove/log.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_hearthgrove_tarred.png",
+              "to": "assets/wodblbackport/textures/blocks/hearthgrove/log_tarred.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_hearthgrove_top.png",
+              "to": "assets/wodblbackport/textures/blocks/hearthgrove/log_top.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_nibbletwig_1.png",
+              "to": "assets/wodblbackport/textures/blocks/nibbletwig/log_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_nibbletwig_2.png",
+              "to": "assets/wodblbackport/textures/blocks/nibbletwig/log_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_nibbletwig_3.png",
+              "to": "assets/wodblbackport/textures/blocks/nibbletwig/log_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_nibbletwig_4.png",
+              "to": "assets/wodblbackport/textures/blocks/nibbletwig/log_4.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_nibbletwig_top.png",
+              "to": "assets/wodblbackport/textures/blocks/nibbletwig/log_top.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_spirit_tree.png",
+              "to": "assets/wodblbackport/textures/blocks/spirit_tree/log_spirit_tree.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_spirit_tree_carved_1.png",
+              "to": "assets/wodblbackport/textures/blocks/spirit_tree/log_spirit_tree_carved_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_spirit_tree_carved_2.png",
+              "to": "assets/wodblbackport/textures/blocks/spirit_tree/log_spirit_tree_carved_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_spirit_tree_carved_3.png",
+              "to": "assets/wodblbackport/textures/blocks/spirit_tree/log_spirit_tree_carved_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_weedwood_1.png",
+              "to": "assets/wodblbackport/textures/blocks/weedwood/log_weedwood_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_weedwood_2.png",
+              "to": "assets/wodblbackport/textures/blocks/weedwood/log_weedwood_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_weedwood_3.png",
+              "to": "assets/wodblbackport/textures/blocks/weedwood/log_weedwood_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_weedwood_4.png",
+              "to": "assets/wodblbackport/textures/blocks/weedwood/log_weedwood_4.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_weedwood_5.png",
+              "to": "assets/wodblbackport/textures/blocks/weedwood/log_weedwood_5.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_weedwood_6.png",
+              "to": "assets/wodblbackport/textures/blocks/weedwood/log_weedwood_6.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_weedwood_7.png",
+              "to": "assets/wodblbackport/textures/blocks/weedwood/log_weedwood_7.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_weedwood_8.png",
+              "to": "assets/wodblbackport/textures/blocks/weedwood/log_weedwood_8.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_weedwood_bark_spook.png",
+              "to": "assets/wodblbackport/textures/blocks/giant_root.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/log_weedwood_spook.png",
+              "to": "assets/wodblbackport/textures/entity/wall_living_root.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_roof.png",
+              "to": "assets/wodblbackport/textures/blocks/mud_brick_shingles.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_brown_rust.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_brown_rust.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_cadmium_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_cadmium_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_camelot_magenta.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_camelot_magenta.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_caribbean_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_caribbean_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_champagne.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_champagne.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_dull_lavender.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_dull_lavender.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_elm_cyan.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_elm_cyan.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_lavender_blue.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_lavender_blue.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_maroon.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_maroon.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_midnight_purple.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_midnight_purple.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_pewter_grey.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_pewter_grey.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_raisin_black.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_raisin_black.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_saffron.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_saffron.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_shadow_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_shadow_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_sushi_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_sushi_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/mud_brick_shingles_stained_vivid_tangerine.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/mud_brick_shingles_stained_vivid_tangerine.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/nibbletwig_plank_door_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_nibbletwig_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/nibbletwig_plank_door_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_nibbletwig_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/nibbletwig_plank_door_treated_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_nibbletwigTreated_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/nibbletwig_plank_door_treated_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_nibbletwigTreated_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/nibbletwig_plank_trapdoor.png",
+              "to": "assets/wodblbackport/textures/blocks/nibbletwig/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/nibbletwig_plank_trapdoor_treated.png",
+              "to": "assets/wodblbackport/textures/blocks/nibbletwigTreated/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/nibbletwig_planks.png",
+              "to": "assets/thebetweenlands/textures/blocks/nibbletwigPlanks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/nibbletwig_planks_treated.png",
+              "to": "assets/thebetweenlands/textures/blocks/nibbletwigTreatedPlanks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/pearl_block.png",
+              "to": "assets/wodblbackport/textures/blocks/pearl_block.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/peat_smouldering.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/peat_smouldering.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/peat_smouldering.png.mcmeta",
+              "to": "assets/wodblbackport/textures/blocks/decor/peat_smouldering.png.mcmeta"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_brown_rust.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_brown_rust.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_cadmium_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_cadmium_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_camelot_magenta.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_camelot_magenta.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_caribbean_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_caribbean_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_champagne.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_champagne.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_dull_lavender.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_dull_lavender.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_elm_cyan.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_elm_cyan.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_lavender_blue.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_lavender_blue.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_maroon.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_maroon.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_midnight_purple.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_midnight_purple.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_pewter_grey.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_pewter_grey.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_raisin_black.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_raisin_black.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_saffron.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_saffron.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_shadow_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_shadow_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_sushi_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_sushi_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/reed_mat_colored_vivid_tangerine.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/reed_mat_colored_vivid_tangerine.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/root_pod.png",
+              "to": "assets/wodblbackport/textures/blocks/root_pod.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rotten_plank_door_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_rotten_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rotten_plank_door_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_rotten_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rotten_plank_door_treated_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_rottenTreated_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rotten_plank_door_treated_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_rottenTreated_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rotten_plank_trapdoor.png",
+              "to": "assets/wodblbackport/textures/blocks/rotten/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rotten_plank_trapdoor_treated.png",
+              "to": "assets/wodblbackport/textures/blocks/rottenTreated/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rotten_planks.png",
+              "to": "assets/thebetweenlands/textures/blocks/rottenPlanks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rotten_planks_treated.png",
+              "to": "assets/thebetweenlands/textures/blocks/rottenTreatedPlanks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rubber_block.png",
+              "to": "assets/wodblbackport/textures/blocks/rubber_block.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rubber_tree_plank_door_treated_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_rubberTreeTreated_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rubber_tree_plank_door_treated_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_rubberTreeTreated_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rubber_tree_plank_trapdoor_treated.png",
+              "to": "assets/wodblbackport/textures/blocks/rubberTreeTreated/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/rubber_tree_planks_treated.png",
+              "to": "assets/thebetweenlands/textures/blocks/rubberTreeTreatedPlanks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_brown_rust.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_brown_rust.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_cadmium_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_cadmium_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_camelot_magenta.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_camelot_magenta.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_caribbean_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_caribbean_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_champagne.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_champagne.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_dull_lavender.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_dull_lavender.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_elm_cyan.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_elm_cyan.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_lavender_blue.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_lavender_blue.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_maroon.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_maroon.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_midnight_purple.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_midnight_purple.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_pewter_grey.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_pewter_grey.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_raisin_black.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_raisin_black.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_saffron.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_saffron.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_shadow_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_shadow_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_sushi_green.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_sushi_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/samite_vivid_tangerine.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/samite_vivid_tangerine.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/sapling_hearthgrove.png",
+              "to": "assets/wodblbackport/textures/blocks/hearthgrove/sapling.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/sapling_nibbletwig.png",
+              "to": "assets/wodblbackport/textures/blocks/nibbletwig/sapling.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/sapling_spirit_tree.png",
+              "to": "assets/wodblbackport/textures/blocks/spirit_tree/sapling.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/scabyst_block.png",
+              "to": "assets/wodblbackport/textures/blocks/scabyst/block.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/scabyst_bricks.png",
+              "to": "assets/wodblbackport/textures/blocks/scabyst/bricks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/scabyst_chiseled_1.png",
+              "to": "assets/wodblbackport/textures/blocks/scabyst/chiseled_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/scabyst_chiseled_2.png",
+              "to": "assets/wodblbackport/textures/blocks/scabyst/chiseled_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/scabyst_chiseled_3.png",
+              "to": "assets/wodblbackport/textures/blocks/scabyst/chiseled_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/scabyst_door_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_scabyst_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/scabyst_door_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_scabyst_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/scabyst_pitstone_dotted.png",
+              "to": "assets/wodblbackport/textures/blocks/scabyst/pitstone_dotted.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/scabyst_pitstone_horizontal.png",
+              "to": "assets/wodblbackport/textures/blocks/scabyst/pitstone_horizontal.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/scabyst_trapdoor.png",
+              "to": "assets/wodblbackport/textures/blocks/scabyst/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/simulacrum_deepman_1.png",
+              "to": "assets/wodblbackport/textures/blocks/simulacrum_deepman_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/simulacrum_deepman_2.png",
+              "to": "assets/wodblbackport/textures/blocks/simulacrum_deepman_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/simulacrum_deepman_3.png",
+              "to": "assets/wodblbackport/textures/blocks/simulacrum_deepman_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/simulacrum_lake_cavern_1.png",
+              "to": "assets/wodblbackport/textures/blocks/simulacrum_lake_cavern_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/simulacrum_lake_cavern_2.png",
+              "to": "assets/wodblbackport/textures/blocks/simulacrum_lake_cavern_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/simulacrum_lake_cavern_3.png",
+              "to": "assets/wodblbackport/textures/blocks/simulacrum_lake_cavern_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/simulacrum_rootman_1.png",
+              "to": "assets/wodblbackport/textures/blocks/simulacrum_rootman_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/simulacrum_rootman_2.png",
+              "to": "assets/wodblbackport/textures/blocks/simulacrum_rootman_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/simulacrum_rootman_3.png",
+              "to": "assets/wodblbackport/textures/blocks/simulacrum_rootman_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/sulfur_block.png",
+              "to": "assets/wodblbackport/textures/blocks/sulfur_block.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/weedwood_door_treated_bottom.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_weedwoodTreated_lower.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/weedwood_door_treated_top.png",
+              "to": "assets/thebetweenlands/textures/blocks/door_weedwoodTreated_upper.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/weedwood_planks_treated.png",
+              "to": "assets/thebetweenlands/textures/blocks/weedwoodTreatedPlanks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/blocks/weedwood_trapdoor_treated.png",
+              "to": "assets/wodblbackport/textures/blocks/weedwoodTreated/trapdoor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/entity/",
+              "to": "assets/wodblbackport/textures/entity/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/entity/draeton_balloon.png",
+              "to": "assets/wodblbackport/textures/entity/draeton/draeton_balloon.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/entity/draeton_carriage.png",
+              "to": "assets/wodblbackport/textures/entity/draeton/draeton_carriage.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/entity/draeton_upgrade_anchor.png",
+              "to": "assets/wodblbackport/textures/entity/draeton/draeton_upgrade_anchor.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/entity/draeton_upgrade_crafting.png",
+              "to": "assets/wodblbackport/textures/entity/draeton/draeton_upgrade_crafting.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/entity/draeton_upgrade_furnace.png",
+              "to": "assets/wodblbackport/textures/entity/draeton/draeton_upgrade_furnace.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/entity/draeton_upgrade_pulley.png",
+              "to": "assets/wodblbackport/textures/entity/draeton/draeton_upgrade_pulley.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/entity/draeton_upgrade_storage.png",
+              "to": "assets/wodblbackport/textures/entity/draeton/draeton_upgrade_storage.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/entity/leakage_hole.png",
+              "to": "assets/wodblbackport/textures/entity/draeton/leakage_hole.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/entity/urchin_spike.png",
+              "to": "assets/wodblbackport/textures/blocks/particle/urchin_spike.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/environment/rain.png",
+              "to": "assets/wodblbackport/textures/environment/rain.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/gui/",
+              "to": "assets/wodblbackport/textures/gui/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/gui/overlay/ring_of_dispersion_indicator_overlay.png",
+              "to": "assets/wodblbackport/textures/gui/overlay/swarm_indicator_overlay.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/",
+              "to": "assets/wodblbackport/textures/items/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/ancient_battle_axe_corrodible.png",
+              "to": "assets/wodblbackport/textures/items/ancient_battle_axe.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/bone_wayfinder.png",
+              "to": "assets/wodblbackport/textures/items/misc/bone_wayfinder.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/chiromaw_egg.png",
+              "to": "assets/wodblbackport/textures/items/chiromaw/chiromaw_egg.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/chiromaw_tame.png",
+              "to": "assets/wodblbackport/textures/items/chiromaw/chiromaw_tame.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/chiromaw_tame_lightning.png",
+              "to": "assets/wodblbackport/textures/items/chiromaw/chiromaw_tame_lightning.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/cooked_snail_egg.png",
+              "to": "assets/wodblbackport/textures/items/food/cooked_snail_egg.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_giant_root.png",
+              "to": "assets/thebetweenlands/textures/items/door_giantRoot.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_giant_root_treated.png",
+              "to": "assets/thebetweenlands/textures/items/door_giantRootTreated.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_hearthgrove.png",
+              "to": "assets/thebetweenlands/textures/items/door_hearthgrove.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_hearthgrove_treated.png",
+              "to": "assets/thebetweenlands/textures/items/door_hearthgroveTreated.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_nibbletwig.png",
+              "to": "assets/thebetweenlands/textures/items/door_nibbletwig.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_nibbletwig_treated.png",
+              "to": "assets/thebetweenlands/textures/items/door_nibbletwigTreated.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_rotten.png",
+              "to": "assets/thebetweenlands/textures/items/door_rotten.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_rotten_treated.png",
+              "to": "assets/thebetweenlands/textures/items/door_rottenTreated.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_rubber_treated.png",
+              "to": "assets/thebetweenlands/textures/items/door_rubberTreeTreated.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_scabyst.png",
+              "to": "assets/thebetweenlands/textures/items/door_scabyst.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/door_weedwood_treated.png",
+              "to": "assets/thebetweenlands/textures/items/door_weedwoodTreated.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/draeton_balloon.png",
+              "to": "assets/wodblbackport/textures/items/draeton/draeton_balloon.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/draeton_burner.png",
+              "to": "assets/wodblbackport/textures/items/draeton/draeton_burner.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dragonfly.png",
+              "to": "assets/wodblbackport/textures/items/draeton/dragonfly.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_brown_rust.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_brown_rust.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_cadmium_green.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_cadmium_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_camelot_magenta.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_camelot_magenta.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_caribbean_green.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_caribbean_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_champagne.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_champagne.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_dull_lavender.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_dull_lavender.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_elm_cyan.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_elm_cyan.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_lavender_blue.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_lavender_blue.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_maroon.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_maroon.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_midnight_purple.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_midnight_purple.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_pewter_grey.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_pewter_grey.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_raisin_black.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_raisin_black.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_saffron.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_saffron.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_shadow_green.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_shadow_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_sushi_green.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_sushi_green.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/dye_vivid_tangerine.png",
+              "to": "assets/wodblbackport/textures/items/dye/dye_vivid_tangerine.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/item_frame.png",
+              "to": "assets/wodblbackport/textures/items/decor/item_frame.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/item_frame_bg.png",
+              "to": "assets/wodblbackport/textures/items/decor/item_frame_bg.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/lurker_skin_patch.png",
+              "to": "assets/wodblbackport/textures/items/draeton/lurker_skin_patch.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/mire_scramble.png",
+              "to": "assets/wodblbackport/textures/items/food/mire_scramble.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/mire_snail_egg.png",
+              "to": "assets/wodblbackport/textures/items/food/mire_snail_egg.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/predator_bow_0.png",
+              "to": "assets/wodblbackport/textures/items/predator_bow0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/predator_bow_1.png",
+              "to": "assets/wodblbackport/textures/items/predator_bow1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/predator_bow_2.png",
+              "to": "assets/wodblbackport/textures/items/predator_bow2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/puffshroom_tendril.png",
+              "to": "assets/wodblbackport/textures/items/food/puffshroom_tendril.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/puffshroom_tendril_smoked.png",
+              "to": "assets/wodblbackport/textures/items/food/puffshroom_tendril_smoked.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/shields/",
+              "to": "assets/wodblbackport/textures/items/shields/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/silk_grub.png",
+              "to": "assets/wodblbackport/textures/blocks/silk/silk_grub_sticks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/silk_grub_cocoon.png",
+              "to": "assets/wodblbackport/textures/blocks/silk/silk_grub_cocoon_sticks.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/silk_mask.png",
+              "to": "assets/wodblbackport/textures/items/silk/silk_mask.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/silk_thread.png",
+              "to": "assets/wodblbackport/textures/items/silk/silk_thread.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/slimy_bone.png",
+              "to": "assets/wodblbackport/textures/blocks/nest/slimy_bone.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/strictly_herblore/ground/",
+              "to": "assets/wodblbackport/textures/items/herbs/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/strictly_herblore/plant_drops/",
+              "to": "assets/wodblbackport/textures/items/herbs/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/sushi.png",
+              "to": "assets/wodblbackport/textures/items/food/sushi.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/weedwood_stick.png",
+              "to": "assets/wodblbackport/textures/blocks/nest/weedwood_stick.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/items/weeping_blue_petal_salad.png",
+              "to": "assets/wodblbackport/textures/items/food/weeping_blue_petal_salad.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/particle/",
+              "to": "assets/wodblbackport/textures/particle/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/particle/beam.png",
+              "to": "assets/wodblbackport/textures/particle/puzzle_beam.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/particle/block/",
+              "to": "assets/wodblbackport/textures/blocks/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/particle/block/mud_tower_beam_origin_particle.png",
+              "to": "assets/wodblbackport/textures/blocks/mud_dungeon/mud_tower_beam_origin_particle.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/particle/item/",
+              "to": "assets/wodblbackport/textures/items/shields/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/particle/item/weedwood_shield_particle.png",
+              "to": "assets/wodblbackport/textures/items/shields/living_weedwood_shield_particle.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/particle/rain_1.png",
+              "to": "assets/wodblbackport/textures/blocks/particle/rain_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/particle/rain_2.png",
+              "to": "assets/wodblbackport/textures/blocks/particle/rain_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/particle/rain_3.png",
+              "to": "assets/wodblbackport/textures/blocks/particle/rain_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/particle/rain_4.png",
+              "to": "assets/wodblbackport/textures/blocks/particle/rain_4.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/",
+              "to": "assets/wodblbackport/textures/blocks/mud_dungeon/"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/censer.png",
+              "to": "assets/wodblbackport/textures/blocks/decor/censer.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/mothhouse_0.png",
+              "to": "assets/wodblbackport/textures/blocks/silk/mothhouse_0.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/mothhouse_1.png",
+              "to": "assets/wodblbackport/textures/blocks/silk/mothhouse_1.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/mothhouse_2.png",
+              "to": "assets/wodblbackport/textures/blocks/silk/mothhouse_2.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/mothhouse_3.png",
+              "to": "assets/wodblbackport/textures/blocks/silk/mothhouse_3.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/prism_mirror.png",
+              "to": "assets/wodblbackport/textures/tiles/prism_mirror.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/puffshroom.png",
+              "to": "assets/wodblbackport/textures/tiles/puffshroom.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/waystone_active.png",
+              "to": "assets/wodblbackport/textures/tiles/waystone_active.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/waystone_grass.png",
+              "to": "assets/wodblbackport/textures/tiles/waystone_grass.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/waystone_inactive.png",
+              "to": "assets/wodblbackport/textures/tiles/waystone_inactive.png"
+            },
+            {
+              "from": "assets/thebetweenlands/textures/tiles/wind_chime.png",
+              "to": "assets/wodblbackport/textures/tiles/wind_chime.png"
+            }
+          ],
+          "neutralize": true,
+          "side": "CLIENT",
+          "optional": false
+        }
+      ]
+    }
+  ]
+}

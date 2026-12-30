@@ -2,6 +2,7 @@ package thebetweenlands.mixins.early.client;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.settings.GameSettings;
+import net.minecraft.util.MovingObjectPosition;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
@@ -20,6 +21,8 @@ import thebetweenlands.forgeevent.BLForgeHooksClient;
 public abstract class MixinMinecraft {
 	@Shadow
 	private int leftClickCounter;
+	@Shadow
+	public MovingObjectPosition objectMouseOver;
 
 	@Inject(method = "startGame", at = @At("TAIL"))
 	private void thebetweenlands$finishedStarting(CallbackInfo ci) {
@@ -53,11 +56,18 @@ public abstract class MixinMinecraft {
 	}
 
 	/**
-	 * @author The Betweenlands
-	 * @reason BL block breaking input
+	 * BL block breaking input: ClientBlockDamageEvent around the vanilla code. Two injections and not an overwrite: Backhand hooks
+	 * resetBlockRemoving in this method (breaking blocks with the offhand).
 	 */
-	@Overwrite
-	public void func_147115_a(boolean leftClick) {
-		this.leftClickCounter = BLForgeHooksClient.handleBlockBreakingInput(leftClick, this.leftClickCounter);
+	@Inject(method = "func_147115_a", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/multiplayer/WorldClient;getBlock(III)Lnet/minecraft/block/Block;"), cancellable = true)
+	private void thebetweenlands$preBlockDamage(boolean leftClick, CallbackInfo ci) {
+		if (BLForgeHooksClient.postPreBlockDamageEvent()) ci.cancel();
+	}
+
+	@Inject(method = "func_147115_a", at = @At("RETURN"))
+	private void thebetweenlands$postBlockDamage(boolean leftClick, CallbackInfo ci) {
+		if (leftClick && this.leftClickCounter <= 0 && this.objectMouseOver != null && this.objectMouseOver.typeOfHit == MovingObjectPosition.MovingObjectType.BLOCK) {
+			BLForgeHooksClient.postPostBlockDamageEvent();
+		}
 	}
 }

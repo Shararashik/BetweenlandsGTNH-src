@@ -35,20 +35,20 @@ public class EntityLurkerSkinRaft extends EntityBoat {
         this.shield.stackSize = 1;
     }
 
-    /** Lurker skin shield right click: on water within 5 blocks place the raft and mount it (not when sneaking). */
-    public static ItemStack tryPlace(ItemStack stack, World world, EntityPlayer player) {
+    /** Lurker skin shield right click: on water within 5 blocks place the raft and mount it (not when sneaking). True = placed. */
+    public static boolean tryPlace(ItemStack stack, World world, EntityPlayer player) {
         float pitch = player.rotationPitch, yaw = player.rotationYaw;
         Vec3 from = Vec3.createVectorHelper(player.posX, player.boundingBox.minY + player.getEyeHeight(), player.posZ);
         float yc = (float) Math.cos(-yaw * 0.017453292F - Math.PI), ys = (float) Math.sin(-yaw * 0.017453292F - Math.PI);
         float pc = (float) -Math.cos(-pitch * 0.017453292F), ps = (float) Math.sin(-pitch * 0.017453292F);
         Vec3 to = from.addVector(ys * pc * 5.0D, ps * 5.0D, yc * pc * 5.0D); // addVector
         MovingObjectPosition hit = world.rayTraceBlocks(from, to, true); // rayTraceBlocks with liquids
-        if (hit == null || hit.typeOfHit != MovingObjectPosition.MovingObjectType.BLOCK) return stack;
-        if (world.getBlock(hit.blockX, hit.blockY, hit.blockZ).getMaterial() != Material.water) return stack;
+        if (hit == null || hit.typeOfHit != MovingObjectPosition.MovingObjectType.BLOCK) return false;
+        if (world.getBlock(hit.blockX, hit.blockY, hit.blockZ).getMaterial() != Material.water) return false;
         EntityLurkerSkinRaft raft = new EntityLurkerSkinRaft(world, hit.hitVec.xCoord, hit.hitVec.yCoord - 0.12D,
                 hit.hitVec.zCoord, stack);
         raft.rotationYaw = player.rotationYaw;
-        if (!world.getCollidingBoundingBoxes(raft, raft.boundingBox.expand(-0.1D, -0.1D, -0.1D)).isEmpty()) return stack; // getCollidingBoundingBoxes
+        if (!world.getCollidingBoundingBoxes(raft, raft.boundingBox.expand(-0.1D, -0.1D, -0.1D)).isEmpty()) return false; // getCollidingBoundingBoxes
         if (!world.isRemote) {
             world.spawnEntityInWorld(raft);
             if (!player.isSneaking()) player.mountEntity(raft); // mountEntity
@@ -57,19 +57,14 @@ public class EntityLurkerSkinRaft extends EntityBoat {
             stack.stackSize--;
             if (stack.stackSize <= 0) removeUsed(player, stack);
         }
-        return stack;
+        return true;
     }
 
-    /** The used stack out of the inventory: hotbar, or the Battlegear 2 offhand, which does not take back a returned stack. */
+    /** The used stack out of the inventory: hotbar, or the offhand (Battlegear 2 does not take back a returned stack). */
     private static void removeUsed(EntityPlayer player, ItemStack stack) {
         net.minecraft.entity.player.InventoryPlayer inv = player.inventory;
-        if (inv.getCurrentItem() == stack) { // getCurrentItem
-            inv.setInventorySlotContents(inv.currentItem, null); // setInventorySlotContents(currentItem)
-        } else if (inv instanceof mods.battlegear2.api.core.IInventoryPlayerBattle
-                && ((mods.battlegear2.api.core.IInventoryPlayerBattle) inv).battlegear2$getCurrentOffhandWeapon() == stack) {
-            ((mods.battlegear2.api.core.IInventoryPlayerBattle) inv).battlegear2$setInventorySlotContents(
-                    inv.currentItem + mods.battlegear2.api.core.IInventoryPlayerBattle.WEAPON_SETS, null, true);
-        }
+        if (inv.getCurrentItem() == stack) inv.setInventorySlotContents(inv.currentItem, null);
+        else BLShields.clearOffhand(player, stack);
     }
 
     @Override

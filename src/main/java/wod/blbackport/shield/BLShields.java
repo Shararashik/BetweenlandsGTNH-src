@@ -1,10 +1,13 @@
 package wod.blbackport.shield;
 
 import cpw.mods.fml.common.FMLCommonHandler;
+import cpw.mods.fml.common.Loader;
 import cpw.mods.fml.common.registry.EntityRegistry;
 import cpw.mods.fml.common.registry.GameRegistry;
 import java.util.ArrayList;
 import java.util.List;
+import net.minecraft.entity.Entity;
+import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.common.MinecraftForge;
 import thebetweenlands.blocks.BLBlockRegistry;
@@ -12,7 +15,7 @@ import thebetweenlands.items.misc.ItemGeneric;
 import thebetweenlands.items.misc.ItemGeneric.EnumItemGeneric;
 
 /**
- * Stage 3: the Betweenlands 1.12 shields as Battlegear 2 shields, only with Battlegear 2 loaded. Stats and perks by
+ * Stage 3: the Betweenlands 1.12 shields, with Battlegear 2 or Backhand loaded (OffhandShields; BG2 first). Stats and perks by
  * the author (2026-11-14), the 1.12 recipes in the vanilla workbench (WoD pack recipes go to WoDCompat).
  * Living Weedwood (needs the Spirit Tree mask) waits for the Spirit Tree.
  */
@@ -22,10 +25,35 @@ public final class BLShields {
     public static ItemBLShield livingWeedwood, weedwood, bone, lurkerSkin, dentrothystGreen, dentrothystOrange, dentrothystGreenPolished,
             dentrothystOrangePolished, octine, syrmorite, valonite;
 
+    private static OffhandShields offhand;
+
     private BLShields() {}
 
+    /** Is there a mod that gives the player an offhand? Without one there are no shields. */
+    public static boolean available() {
+        return Loader.isModLoaded("battlegear2") || Loader.isModLoaded("backhand");
+    }
+
+    /** Shields held up with the use key (Backhand) and not in the Battlegear 2 battle mode. */
+    public static boolean usesBackhand() {
+        return !Loader.isModLoaded("battlegear2") && Loader.isModLoaded("backhand");
+    }
+
+    /** The shield the player is blocking with, or null. */
+    public static ItemStack blockingShield(EntityPlayer player) {
+        return offhand == null ? null : offhand.blockingShield(player);
+    }
+
+    static void clearOffhand(EntityPlayer player, ItemStack stack) {
+        offhand.clearOffhand(player, stack);
+    }
+
+    public static void playBlockSound(Entity entity, ItemStack shield, float pitch) {
+        entity.worldObj.playSoundAtEntity(entity, offhand.blockSound(shield), 1.0F, pitch);
+    }
+
     private static ItemBLShield add(String name, ItemBLShield.Perk perk, float seconds, int durability, float decay, int ench, ItemStack repair) {
-        ItemBLShield s = new ItemBLShield(name, perk, seconds, durability, decay, ench, repair);
+        ItemBLShield s = offhand.create(name, perk, seconds, durability, decay, ench, repair);
         GameRegistry.registerItem(s, name);
         ALL.add(s);
         return s;
@@ -37,6 +65,11 @@ public final class BLShields {
     }
 
     public static void register(Object mod, int entityId) {
+        try { // by name: each of the two only loads with its mod
+            offhand = (OffhandShields) Class.forName("wod.blbackport.shield." + (usesBackhand() ? "BackhandShields" : "Battlegear2Shields")).newInstance();
+        } catch (Exception e) {
+            throw new RuntimeException("[WoDBLBackport] Shields", e);
+        }
         ItemStack rope = ItemGeneric.createStack(EnumItemGeneric.SWAMP_REED_ROPE, 1);
         ItemStack stick = ItemGeneric.createStack(EnumItemGeneric.WEEDWOOD_STICK, 1);
         ItemStack lurker = ItemGeneric.createStack(EnumItemGeneric.LURKER_SKIN, 1);
@@ -75,8 +108,9 @@ public final class BLShields {
 
         EntityRegistry.registerModEntity(EntityLurkerSkinRaft.class, "lurkerSkinRaft", entityId, mod, 80, 3, true);
         ShieldEvents events = new ShieldEvents();
-        MinecraftForge.EVENT_BUS.register(events); // ShieldBlockEvent, LivingAttackEvent, EntityJoinWorldEvent
+        MinecraftForge.EVENT_BUS.register(events); // LivingAttackEvent, EntityJoinWorldEvent
         FMLCommonHandler.instance().bus().register(events); // WorldTickEvent
         FMLCommonHandler.instance().bus().register(new ShieldCharge());
+        offhand.register();
     }
 }

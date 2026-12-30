@@ -41,5 +41,6 @@ public final class BLShieldsClient {
         renderer(BLShields.valonite, new ModelValoniteShield());
         RenderingRegistry.registerEntityRenderingHandler(EntityLurkerSkinRaft.class, new RenderLurkerSkinRaft());
         MinecraftForge.EVENT_BUS.register(new ShieldCharge.Fov());
+        if (BLShields.usesBackhand()) MinecraftForge.EVENT_BUS.register(new BackhandShieldsClient());
     }
 }

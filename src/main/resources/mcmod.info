@@ -5,7 +5,9 @@
 	"version": "${modVersion}",
 	"mcversion": "${minecraftVersion}",
 	"authorList": [ "Angry Pixel" ],
-	"url": "http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/mods-discussion/1441135"
+	"url": "http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/mods-discussion/1441135",
+	"requiredMods": [ "depensurer" ],
+	"dependencies": [ "depensurer" ]
 },
 {
     "modid": "wodblbackport",

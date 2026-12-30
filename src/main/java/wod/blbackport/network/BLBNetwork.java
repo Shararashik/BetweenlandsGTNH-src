@@ -27,6 +27,40 @@ public final class BLBNetwork {
         channel.registerMessage(DraetonSync.Handler.class, DraetonSync.class, 4, Side.CLIENT); // 0.117
         channel.registerMessage(LastKilled.Handler.class, LastKilled.class, 5, Side.CLIENT); // 0.127
         channel.registerMessage(SimulacrumState.Handler.class, SimulacrumState.class, 6, Side.CLIENT); // 0.132
+        channel.registerMessage(ShieldStamina.Handler.class, ShieldStamina.class, 7, Side.CLIENT); // 1.25, Backhand
+    }
+
+    /** Server -> client: the shield stamina of the player himself (BackhandShields). */
+    public static class ShieldStamina implements IMessage {
+        public float value;
+        public boolean exhausted;
+
+        public ShieldStamina() {}
+
+        public ShieldStamina(float value, boolean exhausted) {
+            this.value = value;
+            this.exhausted = exhausted;
+        }
+
+        @Override
+        public void fromBytes(ByteBuf buf) {
+            this.value = buf.readFloat();
+            this.exhausted = buf.readBoolean();
+        }
+
+        @Override
+        public void toBytes(ByteBuf buf) {
+            buf.writeFloat(this.value);
+            buf.writeBoolean(this.exhausted);
+        }
+
+        public static class Handler implements IMessageHandler<ShieldStamina, IMessage> {
+            @Override
+            public IMessage onMessage(ShieldStamina msg, MessageContext ctx) {
+                wod.blbackport.shield.BackhandShields.received = new wod.blbackport.shield.BackhandShields.Stamina(msg.value, msg.exhausted); // taken on the next tick
+                return null;
+            }
+        }
     }
 
     /** Client -> server: the player jumped in the air with a tame chiromaw on his head. */

@@ -3,32 +3,24 @@ package wod.blbackport.shield;
 import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 import java.util.List;
-import mods.battlegear2.api.IEnchantable;
-import mods.battlegear2.api.ISheathed;
-import mods.battlegear2.api.shield.IShield;
-import mods.battlegear2.enchantments.BaseEnchantment;
 import net.minecraft.client.renderer.texture.IIconRegister;
-import net.minecraft.enchantment.EnumEnchantmentType;
-import net.minecraft.enchantment.Enchantment;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.DamageSource;
 import net.minecraft.util.EnumChatFormatting;
 import net.minecraft.util.StatCollector;
-import net.minecraft.world.World;
 import thebetweenlands.creativetabs.BLCreativeTabs;
 import wod.blbackport.WoDBetweenlandsBackport;
 
 /**
- * A Betweenlands 1.12 shield as a Battlegear 2 shield (IShield): blocks in the offhand in battle mode, like the BG2
- * shields. Stats (author, 2026-11-14): block time (BG2 stamina bar = 1 / (block time x 20) per tick), durability,
- * stamina used per point of blocked damage, enchantability; each better than its BG2 counterpart. Recovery, block
- * angle (60) and bash timer (10) as BG2; BG2's shield enchantments (shield usage, recover) work the same way.
+ * A Betweenlands 1.12 shield, the part that does not depend on the offhand mod: ItemBLShieldBG2 blocks in the battle mode
+ * of Battlegear 2, ItemBLShieldBackhand with the use key in either hand (Backhand). Stats (author, 2026-11-14): block time
+ * (stamina 1 / (block time x 20) per tick), durability, stamina used per point of blocked damage, enchantability.
  * The perks are in ShieldEvents / ShieldCharge / EntityLurkerSkinRaft. The 3D model is drawn by ShieldItemRenderer;
  * the item icon is the 1.12 particle texture (break particles).
  */
-public class ItemBLShield extends Item implements IShield, ISheathed, IEnchantable {
+public class ItemBLShield extends Item {
 
     public enum Perk { NONE, FIRE, CHARGE, REFLECT, SPLASH, RAFT, LIVING }
 
@@ -56,56 +48,32 @@ public class ItemBLShield extends Item implements IShield, ISheathed, IEnchantab
         return this.blockSeconds;
     }
 
-    @Override
+    /** Stamina (0..1) used per tick of blocking. */
     public float getDecayRate(ItemStack shield) {
-        int use = mods.battlegear2.api.EnchantmentHelper.getEnchantmentLevel(BaseEnchantment.shieldUsage, shield);
-        return 1.0F / (this.blockSeconds * 20.0F) * (1.0F - use * 0.1F);
+        return 1.0F / (this.blockSeconds * 20.0F);
     }
 
-    @Override
+    /** Stamina back per tick while not blocking (Battlegear 2 shields: 0.01). */
     public float getRecoveryRate(ItemStack shield) {
-        int recover = mods.battlegear2.api.EnchantmentHelper.getEnchantmentLevel(BaseEnchantment.shieldRecover, shield);
-        return 0.01F * (1.0F + recover * 0.2F);
+        return 0.01F;
     }
 
-    @Override
     public boolean canBlock(ItemStack shield, DamageSource source) {
-        return !source.isUnblockable(); // isUnblockable
+        return !source.isUnblockable();
     }
 
-    @Override
+    /** Stamina used by a blocked hit. */
     public float getDamageDecayRate(ItemStack shield, float amount) {
         return this.damageDecay * amount;
     }
 
-    @Override
+    /** Degrees to each side of the look. */
     public float getBlockAngle(ItemStack shield) {
         return 60.0F;
     }
 
-    @Override
-    public int getBashTimer(ItemStack shield) {
-        return 10;
-    }
-
-    @Override
     public void blockAnimation(EntityPlayer player, float dmg) {
-        player.worldObj.playSoundAtEntity(player, "battlegear2:shield", 1.0F, 1.0F);
-    }
-
-    @Override
-    public float getDamageReduction(ItemStack shield, DamageSource source) {
-        return 0.0F;
-    }
-
-    @Override
-    public boolean sheatheOnBack(ItemStack item) {
-        return true;
-    }
-
-    @Override
-    public boolean isEnchantable(Enchantment enchantment, ItemStack stack) {
-        return enchantment.type == EnumEnchantmentType.all; // type
+        BLShields.playBlockSound(player, new ItemStack(this), 1.0F);
     }
 
     @Override
@@ -122,12 +90,6 @@ public class ItemBLShield extends Item implements IShield, ISheathed, IEnchantab
     public boolean getIsRepairable(ItemStack toRepair, ItemStack repair) { // getIsRepairable
         return repair != null && this.repair != null && repair.getItem() == this.repair.getItem()
                 && (this.repair.getItemDamage() == 32767 || repair.getItemDamage() == this.repair.getItemDamage());
-    }
-
-    @Override
-    public ItemStack onItemRightClick(ItemStack stack, World world, EntityPlayer player) { // onItemRightClick
-        if (this.perk == Perk.RAFT) return EntityLurkerSkinRaft.tryPlace(stack, world, player);
-        return stack;
     }
 
     @Override

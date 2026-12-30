@@ -7,8 +7,22 @@ Made for the Winds of Divinity modpack. modid `thebetweenlands`; the backported 
 
 <img src="images/logo.png" alt="Slop Port 1.7.10" width="400">
 
-**Do not install together with** the original `TheBetweenlands-1.0.6-alpha-universal.jar` or `WoDBetweenlandsBackport-*.jar`:
-this jar replaces both.
+## Installing
+
+Almost all original textures and sounds are left out of this repository and its jar. They are read from the two original jars by
+Dep Ensurer, so **all of these are required to run the mod**:
+
+| File | Where to put it | Needed on |
+| --- | --- | --- |
+| `thebetweenlands-<version>.jar` (this mod) | `mods/` | client and server |
+| [Dep Ensurer](https://github.com/AngelicIndustries/DepEnsurer) 0.0.1 or newer | `mods/` | client and server |
+| [`TheBetweenlands-1.0.6-alpha-universal.jar`](https://www.curseforge.com/minecraft/mc-mods/angry-pixel-the-betweenlands-mod/files/2317389) (original, 1.7.10) | `depensurer/jars/` | client |
+| [`TheBetweenlands-3.9.6-universal.jar`](https://www.curseforge.com/minecraft/mc-mods/angry-pixel-the-betweenlands-mod/files/4479688) (original, 1.12.2) | `depensurer/jars/` | client |
+
+`depensurer/jars/` is in the game folder, next to `mods/`; create it if it is not there. Use exactly these two versions.
+The original jars are only read for their textures and sounds, they are not loaded as mods.
+
+Do not install `WoDBetweenlandsBackport-*.jar`: this mod replaces it.
 
 ## What is different from the original 1.0.6-alpha
 
@@ -42,7 +56,7 @@ cascading world generation, modern Java and Angelica. The full list is below; ve
 - Spirit Tree faces (boss): large face with spit, bite, breath, spike waves and root grabbers; small faces; tame face on a
   small spirit tree.
 - Sludge Worm Dungeon mobs: Moving Spawner Hole, Sludge Worm, Tiny Sludge Worm and egg sacs, Wall Lamprey, Sludge Wall
-  Jet turret, Wall Living Root, Splodeshroom, Crypt Crawler (three kinds, weapons and Battlegear 2 shields), Ash Sprite,
+  Jet turret, Wall Living Root, Splodeshroom, Crypt Crawler (three kinds, weapons and shields), Ash Sprite,
   Barrishee (boss), Large Sludge Worm, Sludge Menace (boss).
 - "Them": figures from a simulacrum that walk up to the player and dissolve, with a screen distortion.
 
@@ -75,7 +89,7 @@ cascading world generation, modern Java and Angelica. The full list is below; ve
 - Mud dungeon blocks: carved and decaying mud bricks, pillars, tiles, carved rotten bark, compacted mud, collapsing blocks,
   mirages, wall candles, candle pots, support beams, brazier, alcoves, loot pots, climbable bricks, edge plants,
   cryptweed, string roots, pale grass, rotbulb, puffshroom.
-- Shields for Battlegear 2: weedwood, living weedwood, bone, lurker skin (raft), dentrothyst, syrmorite (charge), octine
+- Shields for Battlegear 2 or Backhand: weedwood, living weedwood, bone, lurker skin (raft), dentrothyst, syrmorite (charge), octine
   (sets on fire), valonite (reflects).
 - Food: barnacle, anadia, olm eggs and olmlet, mire snail eggs, mire scramble, weeping blue petal salad, sushi, spirit
   fruit, Pearled Pear, nibblesticks, puffshroom tendrils.
@@ -115,6 +129,8 @@ cascading world generation, modern Java and Angelica. The full list is below; ve
 
 ### Technical
 
+- Original textures and sounds are taken from the original jars by Dep Ensurer (`META-INF/depensurer.json`); the jar holds
+  the ones made or changed for this build and a few copies that cannot be mapped.
 - ASM coremod replaced by early mixins (UniMixins / GTNH mixin loader).
 - Cascading world generation reduced: decorators and ores centred (+8), orphan chunks unloaded, ore veins skip unloaded
   chunks.
@@ -127,25 +143,25 @@ cascading world generation, modern Java and Angelica. The full list is below; ve
 ## Requirements
 
 - Minecraft 1.7.10, Forge 10.13.4.1614, UniMixins (or another GTNH mixin loader).
-- Optional: Battlegear 2 (shields), Waila (moth house info), Thaumcraft (warp from "Them"), More Fun Quicksand Mod
+- Dep Ensurer 0.0.1 or newer and, on the client, the two original Betweenlands jars (see Installing).
+- Optional: Battlegear 2 or Backhand (shields; with Backhand they are raised with the use key, in either hand), Waila (moth house info), Thaumcraft (warp from "Them"), More Fun Quicksand Mod
   (Mire Walking Ring on its blocks), Angelica (background block rendering), AquaAcrobatics / WitcheryExtras (camera fixes).
 
 ## Building
 
 ```
-sh build.sh                      # VERSION=1.23-wod by default, JAVA_HOME defaults to C:/Program Files/Java/jdk-21
-VERSION=1.24-wod sh build.sh
+sh build.sh                      # VERSION=1.25-wod by default, JAVA_HOME defaults to C:/Program Files/Java/jdk-21
+VERSION=1.26-wod sh build.sh
 ```
 
 Needs JDK 21. The result is `build/libs/thebetweenlands-<version>.jar`. Versions are `<N>-wod`; `1.23-wod` follows `1.0.6-alpha-wod.22`.
 
 `dependencies.gradle` takes the optional mods (Battlegear 2, Waila, More Fun Quicksand Mod, Angelica) compile-only from
-`../.minecraft/mods`, i.e. it expects this folder to sit inside the Prism Launcher instance of the pack. To build
+`../../.minecraft/mods`, i.e. it expects this folder to sit two levels inside the Prism Launcher instance of the pack. Backhand comes from the GTNH maven. To build
 elsewhere, point `modsDir` in `dependencies.gradle` to a folder with those jars.
 
 ## Credits and license
 
 The Betweenlands is made by Angry Pixel (github.com/Angry-Pixel/The-Betweenlands); its code and assets belong to them.
 The `1.7.10` branch of their repository carries no license file, so no redistribution rights are granted by it.
-Check the terms of The Betweenlands before making this repository or its jars public.
 The build setup comes from the GTNH ExampleMod template (GTNewHorizons).

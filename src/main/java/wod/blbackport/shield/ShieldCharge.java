@@ -16,11 +16,11 @@ import net.minecraftforge.client.event.FOVUpdateEvent;
 
 /**
  * 1.12 ItemSwatShield charge for the Syrmorite shield (author: test it; the Valonite shield has no charge here).
- * While blocking (BG2, offhand) sneak to prepare; stop sneaking to charge for (clamp(prep / 20 - 0.2, 0, 1))^2 x 80
+ * While blocking sneak to prepare; stop sneaking to charge for (clamp(prep / 20 - 0.2, 0, 1))^2 x 80
  * ticks: each tick on the ground +0.35 forward motion (client, the player moves himself), 0.15 exhaustion (server);
  * living things within 1 block and 45 degrees of the movement are rammed for 7 damage (1.12: 10) and knockback 2. While
  * charging, attacks with an attacker are blocked (ShieldEvents). 8 s cooldown after a charge (1.12 CooldownTracker).
- * Runs on both sides from the same inputs (sneaking and BG2 blocking are synced), the state is kept per side.
+ * Runs on both sides from the same inputs (sneaking and blocking are synced), the state is kept per side.
  */
 public final class ShieldCharge {
 
@@ -61,7 +61,7 @@ public final class ShieldCharge {
         s.lastX = p.posX;
         s.lastZ = p.posZ;
         if (s.cooldown > 0) s.cooldown--;
-        ItemStack shield = ShieldEvents.blockingShield(p);
+        ItemStack shield = BLShields.blockingShield(p);
         if (ShieldEvents.perk(shield) != ItemBLShield.Perk.CHARGE) {
             if (s.running > 0) s.cooldown = COOLDOWN;
             s.preparing = false;

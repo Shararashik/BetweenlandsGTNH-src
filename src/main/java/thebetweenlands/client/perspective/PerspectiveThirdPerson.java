@@ -18,6 +18,9 @@ public class PerspectiveThirdPerson extends PerspectiveFirstPerson {
 	@Override
 	protected final void orient(World world, EntityLivingBase viewer, double x, double y, double z, float yaw, float pitch) {
 		double extent = 4;
+		// WoD: the orbit is turned by the interpolated angles (vanilla used rotationYaw/rotationPitch of the current tick:
+		// a vehicle that turns its rider every tick, like the Et Futurum boat, made the third person camera jump per tick)
+		float viewYaw = yaw, viewPitch = pitch;
 		if (isFrontFacing()) {
 			pitch += 180;
 		}
@@ -39,11 +42,11 @@ public class PerspectiveThirdPerson extends PerspectiveFirstPerson {
 		if (isFrontFacing()) {
 			GL11.glRotatef(180, 0, 1, 0);
 		}
-		GL11.glRotatef(viewer.rotationPitch - pitch, 1, 0, 0);
-		GL11.glRotatef(viewer.rotationYaw - yaw, 0, 1, 0);
+		GL11.glRotatef(viewPitch - pitch, 1, 0, 0);
+		GL11.glRotatef(viewYaw - yaw, 0, 1, 0);
 		GL11.glTranslatef(0, 0, (float) -extent);
-		GL11.glRotatef(yaw - viewer.rotationYaw, 0, 1, 0);
-		GL11.glRotatef(pitch - viewer.rotationPitch, 1, 0, 0);
+		GL11.glRotatef(yaw - viewYaw, 0, 1, 0);
+		GL11.glRotatef(pitch - viewPitch, 1, 0, 0);
 	}
 
 	protected boolean isFrontFacing() {

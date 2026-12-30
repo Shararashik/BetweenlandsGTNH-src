@@ -8,9 +8,6 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import mods.battlegear2.api.PlayerEventChild;
-import mods.battlegear2.api.core.IBattlePlayer;
-import mods.battlegear2.api.core.IInventoryPlayerBattle;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.player.EntityPlayer;
@@ -25,7 +22,7 @@ import net.minecraftforge.event.entity.EntityJoinWorldEvent;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
 
 /**
- * Shield perks on top of the Battlegear 2 blocking (BG2 handles stamina, angle, durability and posts ShieldBlockEvent):
+ * Shield perks on top of the blocking (stamina, angle, durability: Battlegear 2 itself, or BackhandShields):
  * Octine sets the attacker (immediate source) on fire for 4 s (1.12); Valonite returns 30% of the blocked melee damage
  * to the attacker and reflects arrows back (1.12 reflects any IProjectile; in 1.7.10 only arrows can be turned around:
  * thrown entities and fireballs act in their own impact code); Dentrothyst keeps out splash potions (1.12
@@ -36,8 +33,9 @@ public final class ShieldEvents {
 
     /** Living Weedwood: share of the blocked damage that still goes through (author: 9 s block, but blocks less). */
     public static final float LIVING_PASS = 0.4F;
+    private static final Map<EntityPlayer, Integer> SPIT_COOLDOWN = new java.util.WeakHashMap<EntityPlayer, Integer>();
 
-    /** Living Weedwood breaks: the small mask stays in the hand (1.12 onShieldBreak; the slot is still BG2's offhand slot here). */
+    /** Living Weedwood breaks: the small mask stays in the hand (1.12 onShieldBreak; the current slot is still the shield's here). */
     @SubscribeEvent
     public void onDestroy(net.minecraftforge.event.entity.player.PlayerDestroyItemEvent event) {
         if (event.original == null || !(event.original.getItem() instanceof ItemBLShield) || ((ItemBLShield) event.original.getItem()).perk != ItemBLShield.Perk.LIVING) return;
@@ -53,15 +51,13 @@ public final class ShieldEvents {
      * Living Weedwood while blocking (1.12 ItemLivingWeedwoodShield.onUpdate): every 30..59 ticks spits sap (damage 4.5)
      * at the nearest hostile mob within 8 blocks (3 up/down) and 70 degrees of the look; now and then the face's sound.
      */
-    private static void livingTick(EntityPlayer owner, ItemStack stack) {
+    private static void livingTick(EntityPlayer owner) {
         World world = owner.worldObj;
-        net.minecraft.nbt.NBTTagCompound nbt = stack.getTagCompound();
-        if (nbt == null) stack.setTagCompound(nbt = new net.minecraft.nbt.NBTTagCompound());
-        int cd = nbt.getInteger("wodSpitCooldown");
-        if (cd > 0) {
-            nbt.setInteger("wodSpitCooldown", cd - 1);
+        Integer cd = SPIT_COOLDOWN.get(owner);
+        if (cd != null && cd > 0) {
+            SPIT_COOLDOWN.put(owner, cd - 1);
         } else {
-            nbt.setInteger("wodSpitCooldown", 30 + world.rand.nextInt(30));
+            SPIT_COOLDOWN.put(owner, 30 + world.rand.nextInt(30));
             net.minecraft.util.Vec3 look = owner.getLookVec(); // getLookVec
             net.minecraft.util.Vec3 eyes = net.minecraft.util.Vec3.createVectorHelper(owner.posX, owner.posY + owner.getEyeHeight(), owner.posZ);
             EntityLivingBase target = null;
@@ -91,14 +87,6 @@ public final class ShieldEvents {
         }
     }
 
-    /** The shield the player is blocking with (BG2 battle mode, offhand), or null. */
-    public static ItemStack blockingShield(EntityPlayer player) {
-        if (!(player instanceof IBattlePlayer) || !((IBattlePlayer) player).battlegear2$isBlockingWithShield()) return null;
-        if (!(player.inventory instanceof IInventoryPlayerBattle)) return null;
-        ItemStack s = ((IInventoryPlayerBattle) player.inventory).battlegear2$getCurrentOffhandWeapon();
-        return s != null && s.getItem() instanceof ItemBLShield ? s : null;
-    }
-
     public static ItemBLShield.Perk perk(ItemStack shield) {
         return shield == null ? ItemBLShield.Perk.NONE : ((ItemBLShield) shield.getItem()).perk;
     }
@@ -112,28 +100,24 @@ public final class ShieldEvents {
         return yaw < angle && yaw > -angle;
     }
 
-    @SubscribeEvent
-    public void onShieldBlock(PlayerEventChild.ShieldBlockEvent event) {
-        EntityPlayer player = event.entityPlayer;
-        if (player.worldObj.isRemote || !(event.shield.getItem() instanceof ItemBLShield)) return;
-        ItemBLShield.Perk perk = perk(event.shield);
-        Entity immediate = event.source.getSourceOfDamage(); // getSourceOfDamage
-        Entity attacker = event.source.getEntity(); // getEntity
-        if (perk == ItemBLShield.Perk.LIVING) {
-            event.ammountRemaining = Math.max(event.ammountRemaining, event.ammount * LIVING_PASS);
-        }
+    /** A hit was blocked (server): the perks answering it. Returns the damage that still goes through. */
+    static float blocked(EntityPlayer player, ItemStack shield, DamageSource source, float amount) {
+        ItemBLShield.Perk perk = perk(shield);
+        Entity immediate = source.getSourceOfDamage(), attacker = source.getEntity();
+        if (perk == ItemBLShield.Perk.LIVING) return amount * LIVING_PASS;
         if (perk == ItemBLShield.Perk.FIRE && immediate != null) {
-            immediate.setFire(4); // setFire
+            immediate.setFire(4);
         } else if (perk == ItemBLShield.Perk.REFLECT && attacker instanceof EntityLivingBase && attacker == immediate && attacker != player) {
-            attacker.attackEntityFrom(DamageSource.causePlayerDamage(player), event.ammount * 0.3F); // causePlayerDamage
+            attacker.attackEntityFrom(DamageSource.causePlayerDamage(player), amount * 0.3F);
         }
+        return 0.0F;
     }
 
     @SubscribeEvent(priority = EventPriority.HIGH)
     public void onAttack(LivingAttackEvent event) {
         if (!(event.entityLiving instanceof EntityPlayer) || event.entityLiving.worldObj.isRemote) return;
         EntityPlayer player = (EntityPlayer) event.entityLiving;
-        ItemStack shield = blockingShield(player);
+        ItemStack shield = BLShields.blockingShield(player);
         if (shield == null) return;
         ItemBLShield item = (ItemBLShield) shield.getItem();
         Entity immediate = event.source.getSourceOfDamage();
@@ -193,13 +177,13 @@ public final class ShieldEvents {
         if (event.phase == TickEvent.Phase.START) {
             for (Object o : world.playerEntities) {
                 EntityPlayer p = (EntityPlayer) o;
-                ItemStack s = blockingShield(p);
-                if (perk(s) == ItemBLShield.Perk.LIVING) livingTick(p, s);
+                ItemStack s = BLShields.blockingShield(p);
+                if (perk(s) == ItemBLShield.Perk.LIVING) livingTick(p);
             }
             this.snapshots.clear();
             for (Object o : world.playerEntities) { // playerEntities
                 EntityPlayer p = (EntityPlayer) o;
-                if (perk(blockingShield(p)) != ItemBLShield.Perk.SPLASH) continue;
+                if (perk(BLShields.blockingShield(p)) != ItemBLShield.Perk.SPLASH) continue;
                 Map<Integer, PotionEffect> effects = new HashMap<Integer, PotionEffect>();
                 for (Object e : p.getActivePotionEffects()) { // getActivePotionEffects
                     PotionEffect pe = (PotionEffect) e;

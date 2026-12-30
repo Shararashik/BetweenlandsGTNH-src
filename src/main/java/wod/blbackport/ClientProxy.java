@@ -168,7 +168,7 @@ public class ClientProxy extends CommonProxy {
         wod.blbackport.client.particle.SonicScreamFX.Handler screech = new wod.blbackport.client.particle.SonicScreamFX.Handler();
         cpw.mods.fml.common.FMLCommonHandler.instance().bus().register(screech);
         MinecraftForge.EVENT_BUS.register(screech);
-        if (cpw.mods.fml.common.Loader.isModLoaded("battlegear2")) wod.blbackport.shield.BLShieldsClient.register();
+        if (wod.blbackport.shield.BLShields.available()) wod.blbackport.shield.BLShieldsClient.register();
         wod.blbackport.client.model.BlockModels.init(); // bake before the chunk builder threads ask for them
     }
 

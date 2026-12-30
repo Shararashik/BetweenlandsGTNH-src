@@ -1,6 +1,5 @@
 package wod.blbackport.entity.dungeon;
 
-import cpw.mods.fml.common.Loader;
 import java.util.List;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
@@ -47,7 +46,7 @@ import wod.blbackport.shield.ShieldCharge;
  * rams for the rest of 60 ticks, as the syrmorite shield ram of this mod: 0.35 forward a tick on the ground, 7 damage and
  * knockback to what is within 1 block and 45 degrees of its movement). A shield blocks hits coming from in front (1.12
  * canBlockDamageSource, after 5 ticks of blocking, not unblockable damage): no damage, a melee attacker is knocked back 0.5,
- * sound battlegear2:shield. Held items drop with the vanilla 8.5% chance. Loot (1.12 crypt_crawler.json, one roll): reed
+ * sound of the offhand mod's shields. Held items drop with the vanilla 8.5% chance. Loot (1.12 crypt_crawler.json, one roll): reed
  * rope 1..3 (35), syrmorite nugget (15), octine nugget (13), dragonfly wing, lurker skin, parchment (1.12 amate paper; 10
  * each), reed donut (5), tar drip (3), valonite shard (1.12 splinter; 1). The 1.12 ancient remnants and the event candy
  * are not ported.
@@ -230,14 +229,14 @@ public class EntityCryptCrawler extends EntityMob implements IEntityBL {
             if (im instanceof EntityLivingBase && !(im instanceof EntityArrow) && !(im instanceof EntityThrowable)) {
                 ((EntityLivingBase) im).knockBack(this, 0.5F, this.posX - im.posX, this.posZ - im.posZ);
             }
-            ItemStack shield = this.getOffhand();
+            ItemStack shield = this.getOffhand(), hit = shield;
             if (shield != null && amount >= 3.0F) {
                 shield.damageItem(1 + MathHelper.floor_float(amount), this); // damageItem
                 if (shield.stackSize <= 0) shield = null;
                 this.setOffhand(shield == null ? null : shield.copy());
             }
             this.recentlyBlockedAttack = true;
-            this.worldObj.playSoundAtEntity(this, "battlegear2:shield", 1.0F, 0.8F + this.rand.nextFloat() * 0.4F);
+            if (hit != null) wod.blbackport.shield.BLShields.playBlockSound(this, hit, 0.8F + this.rand.nextFloat() * 0.4F);
             return false;
         }
         return super.attackEntityFrom(source, amount);
@@ -257,7 +256,7 @@ public class EntityCryptCrawler extends EntityMob implements IEntityBL {
     }
 
     protected void setRandomEquipment() {
-        boolean shields = Loader.isModLoaded("battlegear2");
+        boolean shields = wod.blbackport.shield.BLShields.available();
         if (!this.isChief()) {
             Item[] weapons = {BLItemRegistry.wightsBane, BLItemRegistry.weedwoodSword, BLItemRegistry.betweenstoneSword, BLItemRegistry.betweenstoneAxe, BLItemRegistry.weedwoodAxe};
             Item weapon = weapons[this.rand.nextInt(5)];
@@ -272,7 +271,7 @@ public class EntityCryptCrawler extends EntityMob implements IEntityBL {
         }
     }
 
-    /** Only loaded with Battlegear 2 (the shield items implement its interfaces). */
+    /** The shield items: null without a mod that gives an offhand (BLShields.available). */
     private static final class Shields {
         static ItemStack get(int kind) {
             Item i = kind == 0 ? wod.blbackport.shield.BLShields.weedwood : kind == 1 ? wod.blbackport.shield.BLShields.bone : wod.blbackport.shield.BLShields.syrmorite;

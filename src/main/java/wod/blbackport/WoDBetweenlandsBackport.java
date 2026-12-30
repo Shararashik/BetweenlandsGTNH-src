@@ -31,7 +31,7 @@ import wod.blbackport.world.BLSpawns;
  * Betweenlands shader compatibility (moved from WoDCompat 1.55). Config: config/thebetweenlands/wodblbackport.cfg.
  */
 @Mod(modid = WoDBetweenlandsBackport.MODID, name = "WoD Betweenlands Backport", version = "0.150",
-        dependencies = "required-after:thebetweenlands;after:battlegear2")
+        dependencies = "required-after:thebetweenlands;after:battlegear2;after:backhand")
 public class WoDBetweenlandsBackport {
 
     public static final String MODID = "wodblbackport";
@@ -322,7 +322,7 @@ public class WoDBetweenlandsBackport {
         EntityRegistry.registerModEntity(wod.blbackport.entity.EntityGlowingGoop.class, "glowingGoop", id++, this, 64, 10, true); // id 14
         EntityRegistry.registerModEntity(wod.blbackport.entity.EntityGreebling.class, "greebling", id++, this, 64, 3, true); // id 15
         EntityRegistry.registerModEntity(wod.blbackport.entity.EntityGreeblingCoracle.class, "greeblingCoracle", id++, this, 80, 3, true); // id 16
-        if (cpw.mods.fml.common.Loader.isModLoaded("battlegear2")) {
+        if (wod.blbackport.shield.BLShields.available()) {
             wod.blbackport.shield.BLShields.register(this, id); // id 17: lurker skin raft
         }
         id++;
@@ -476,7 +476,7 @@ public class WoDBetweenlandsBackport {
         spiritTreeSapling = GameRegistry.registerBlock(new wod.blbackport.block.BlockBackportSapling("spiritTreeSapling", "spirit_tree/sapling",
                 new wod.blbackport.world.gen.WorldGenSmallSpiritTree()), wod.blbackport.item.ItemBlockRare.class, "spiritTreeSapling");
         net.minecraftforge.oredict.OreDictionary.registerOre("treeSapling", spiritTreeSapling);
-        if (cpw.mods.fml.common.Loader.isModLoaded("battlegear2")) wod.blbackport.shield.BLShields.addLateRecipes();
+        if (wod.blbackport.shield.BLShields.available()) wod.blbackport.shield.BLShields.addLateRecipes();
         wod.blbackport.content.DraetonItems.addRecipes(); // 0.116
         if (config.hasChanged()) config.save();
     }

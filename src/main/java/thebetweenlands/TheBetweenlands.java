@@ -95,7 +95,7 @@ import thebetweenlands.world.storage.chunk.ChunkDataBase;
 import thebetweenlands.world.storage.world.WorldDataBase;
 import thebetweenlands.world.teleporter.TeleporterHandler;
 
-@Mod(modid = ModInfo.ID, name = ModInfo.NAME, version = ModInfo.VERSION, guiFactory = ModInfo.CONFIG_GUI)
+@Mod(modid = ModInfo.ID, name = ModInfo.NAME, version = ModInfo.VERSION, dependencies = "required-after:depensurer@[0.0.1,)", guiFactory = ModInfo.CONFIG_GUI)
 public class TheBetweenlands {
 	@SidedProxy(modId = ModInfo.ID, clientSide = ModInfo.CLIENTPROXY_LOCATION, serverSide = ModInfo.COMMONPROXY_LOCATION)
 	public static CommonProxy proxy;
